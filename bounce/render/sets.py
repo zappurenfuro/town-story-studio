@@ -1056,6 +1056,9 @@ def build(name, scene, look=None):
         mod.build(rng, lk)
     else:
         _baseplate_set(rng, night)
+    if lk.get("weather"):
+        from elm_weather import build_weather
+        build_weather(lk["weather"], scene)
     return dict(night=night, look=lk)
 
 

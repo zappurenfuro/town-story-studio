@@ -257,7 +257,7 @@ def main():
     ap.add_argument("--music-db", default=None, help="preview/final: music bed level under the voice (dB, higher = quieter)")
     ap.add_argument("--polish", default=None, help="preview/final: look upgrade none|soft|soft_outline|toon (default: plan.json \"polish\", else none)")
     ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
-    ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
+    ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920, post: reuse segs_final")
     a = ap.parse_args()
     if a.cmd == "cast":
         return cmd_cast()
@@ -283,7 +283,12 @@ def main():
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":
-        _render(a, ["--only-post"])
+        if a.final:
+            if not os.path.isdir(os.path.join(clip_dir(a.name), "segs_final")):
+                ap.error("No final frames. Run final for this clip first.")
+            _render(a, ["--only-post", "--segdir", "segs_final"])
+        else:
+            _render(a, ["--only-post"])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+VERSION 1
+
+946a1f64-df15-4944-ba15-6a025fb12c2e:Bakery Counter:Bakery Counter
+3db5458c-1298-40d8-a031-9539ea8e4af1:Home:Home
+5b10e84e-8340-4f25-8401-0f26c76a581f:School:School
+cfedfd34-da06-4b2b-a556-e7bf054f70de:Street:Street
+6487e219-c11e-5bc8-835c-88c3a1407f16:Buildings:Buildings
+802e0f7a-ae1b-598a-8dc3-63060aca108c:Gardens:Gardens
+43ef20bb-c7c5-5482-a0da-f2a1006f4808:Interiors:Interiors
+a63b9fdf-a189-5d32-b684-9fd40fcb0a95:Furnished rooms:Furnished rooms

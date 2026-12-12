@@ -17,6 +17,8 @@ F = anim.F30
 def alive_layer(a, t0, t1, deg=1.6):
     """Small incommensurate drift on torso, head and arms, faded in/out over 0.2 s. Purely additive (no hold
     keys), so it can run under walks, poses and holds: nobody is ever a statue."""
+    if anim.STILL:
+        return t1
     seed = sum(ord(c) for c in a.name)
     ph = [((seed * (i + 3) * 2654435761) % 1000) / 1000.0 * 2 * math.pi for i in range(8)]
     Ts = (47 * F, 71 * F, 89 * F)

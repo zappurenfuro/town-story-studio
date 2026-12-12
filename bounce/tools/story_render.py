@@ -106,12 +106,34 @@ if os.path.exists(cp):                         # show the spoken language
     c = json.load(open(cp, encoding="utf8"))
     words, times = c["words"], c["times"]
 caps = []
+accent_file = os.path.join(clip, 'accents.json')
+accents = set()
+if os.path.isfile(accent_file):
+    with open(accent_file, encoding='utf-8') as f:
+        accents = set(json.load(f))
+    post.STYLES['story_word'] = dict(post.STYLES['word'], base=.71)
+    post.STYLES['story_gold'] = dict(post.STYLES['story_word'], color=(255,218,96))
+    post.STYLES['opening'] = dict(post.STYLES['story_word'], base=.246)
+opening = 0
+style_file = os.path.join(clip, 'finishing.json')
+if os.path.isfile(style_file):
+    with open(style_file, encoding='utf-8') as f:
+        finish = json.load(f)
+    opening = int(finish.get('opening_words', 0)) if accents and not os.path.exists(cp) else 0
+    if '--grade' not in sys.argv:
+        args.grade = finish.get('grade', args.grade)
 for k, w in enumerate(words):
     t0 = times[k][0]
     t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
     text = w.strip('".,!?;:\u00bf\u00a1\u2026').lower()
     if text:
-        caps.append([t0, t1, text, "word"])
+        style = ('story_gold' if text in accents else 'story_word') if accents else 'word'
+        if k < opening:
+            if k+1 < opening:
+                continue
+            style = 'opening'
+            t0, text = times[0][0], ' '.join(words[:opening]).rstrip(',.').lower()
+        caps.append([t0, t1, text, style])
 data = dict(fps=FPS, captions=caps, effects=[])
 
 import foley  # noqa: E402

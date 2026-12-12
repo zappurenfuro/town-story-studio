@@ -1,0 +1,167 @@
+{
+ "use": "Home living room with linen sofa, armchair, sideboard, radio, and reading lamp",
+ "look": "room",
+ "surface": "wood",
+ "ambience": [
+  "amb_house",
+  34
+ ],
+ "stage": [
+  -8,
+  -2,
+  8,
+  7
+ ],
+ "layout": [
+  [
+   "town_sofa",
+   -3.8,
+   -4.6,
+   0,
+   1,
+   0,
+   null
+  ],
+  [
+   "town_lounge",
+   4.55,
+   -0.95,
+   24,
+   1,
+   0,
+   null
+  ],
+  [
+   "town_sideboard",
+   6.45,
+   -7.15,
+   0,
+   1,
+   0,
+   null
+  ],
+  [
+   "town_lamp",
+   -8.8,
+   -4.9,
+   0,
+   1,
+   0,
+   null
+  ],
+  [
+   "town_endtable",
+   1.58,
+   -3.88,
+   0,
+   1,
+   0,
+   null
+  ],
+  [
+   "town_vase",
+   1.55,
+   -3.88,
+   0,
+   1,
+   1.702,
+   null
+  ],
+  [
+   "town_radio",
+   6.99,
+   -7.02,
+   0,
+   1,
+   2.673,
+   null
+  ],
+  [
+   "town_pillow",
+   -6.1,
+   -4.31,
+   18,
+   1,
+   2.115,
+   null
+  ],
+  [
+   "town_curtain",
+   -4.1,
+   -7.44,
+   0,
+   0.96,
+   1.5,
+   "back"
+  ],
+  [
+   "town_art",
+   6.5,
+   -7.94,
+   0,
+   1,
+   4.02,
+   "back"
+  ],
+  [
+   "town_fern",
+   9.5,
+   -4.24,
+   0,
+   1.36,
+   0,
+   null
+  ],
+  [
+   "town_shelf",
+   -10.1,
+   1.8,
+   -90,
+   1,
+   0,
+   "left"
+  ],
+  [
+   "town_pendant",
+   -1,
+   -0.31,
+   0,
+   1,
+   6.26,
+   "top"
+  ]
+ ],
+ "seats": {
+  "sofa_r": [
+   -2.28,
+   -4.29,
+   0,
+   2.14
+  ],
+  "armchair": [
+   4.52,
+   -0.89,
+   24,
+   1.99
+  ]
+ },
+ "surfaces": {
+  "sideboard": [
+   3.85,
+   -7.94,
+   9.05,
+   -6.35,
+   2.673
+  ],
+  "end_table": [
+   0.88,
+   -4.58,
+   2.28,
+   -3.18,
+   1.702
+  ]
+ },
+ "lanes": [],
+ "spots": [],
+ "regions": []
+}

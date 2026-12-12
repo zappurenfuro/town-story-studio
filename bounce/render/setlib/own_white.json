@@ -1,0 +1,17 @@
+{
+ "use": "a tiny plain white room, nothing in it",
+ "look": "hall",
+ "surface": "tile",
+ "ambience": [
+  "amb_house",
+  20
+ ],
+ "stage": [
+  -9,
+  -6,
+  9,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

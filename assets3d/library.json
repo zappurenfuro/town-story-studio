@@ -1,0 +1,407 @@
+{
+ "chair": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   1.88,
+   2.11,
+   3.15
+  ],
+  "sockets": {
+   "sit": [
+    0.0,
+    0.11,
+    1.25
+   ],
+   "stand": [
+    0.0,
+    2.26,
+    0.0
+   ]
+  }
+ },
+ "stool": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/chair_stool.gltf",
+  "scale": 2.5,
+  "rotate_z": 0,
+  "size_studs": [
+   1.88,
+   1.88,
+   1.25
+  ],
+  "sockets": {
+   "sit": [
+    0.0,
+    0.09,
+    1.25
+   ],
+   "stand": [
+    0.0,
+    2.14,
+    0.0
+   ]
+  }
+ },
+ "couch": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/couch.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   7.5,
+   4.0,
+   3.06
+  ],
+  "sockets": {
+   "sit": [
+    0.0,
+    0.2,
+    1.25
+   ],
+   "stand": [
+    0.0,
+    3.2,
+    0.0
+   ]
+  }
+ },
+ "armchair": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/armchair.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   4.5,
+   4.0,
+   3.06
+  ],
+  "sockets": {
+   "sit": [
+    0.0,
+    0.2,
+    1.25
+   ],
+   "stand": [
+    0.0,
+    3.2,
+    0.0
+   ]
+  }
+ },
+ "bed": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   4.0,
+   7.5,
+   2.5
+  ],
+  "sockets": {
+   "sit": [
+    -1.4,
+    0.0,
+    1.37
+   ],
+   "stand": [
+    0.0,
+    4.95,
+    0.0
+   ]
+  }
+ },
+ "table": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   5.0,
+   5.0,
+   2.5
+  ],
+  "sockets": {
+   "stand": [
+    0.0,
+    3.7,
+    0.0
+   ],
+   "top": [
+    0.0,
+    0.0,
+    2.5
+   ]
+  }
+ },
+ "lamp": {
+  "source": "_src/KayKit-Furniture-Bits-1.0/addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   2.5,
+   2.5,
+   6.3
+  ],
+  "sockets": {
+   "stand": [
+    0.0,
+    2.45,
+    0.0
+   ]
+  }
+ },
+ "bench": {
+  "source": "_src/KayKit-City-Builder-Bits-1.0/addons/kaykit_city_builder_bits/Assets/gltf/bench.gltf",
+  "scale": 13.5,
+  "rotate_z": 0,
+  "size_studs": [
+   5.4,
+   2.03,
+   1.35
+  ],
+  "sockets": {
+   "sit": [
+    0.0,
+    0.1,
+    1.35
+   ],
+   "stand": [
+    0.0,
+    2.21,
+    0.0
+   ]
+  }
+ },
+ "streetlight": {
+  "source": "_src/KayKit-City-Builder-Bits-1.0/addons/kaykit_city_builder_bits/Assets/gltf/streetlight.gltf",
+  "scale": 11.459,
+  "rotate_z": 0,
+  "size_studs": [
+   3.09,
+   0.79,
+   11.0
+  ],
+  "sockets": {
+   "stand": [
+    0.0,
+    1.6,
+    0.0
+   ]
+  }
+ },
+ "bush": {
+  "source": "_src/KayKit-City-Builder-Bits-1.0/addons/kaykit_city_builder_bits/Assets/gltf/bush.gltf",
+  "scale": 5.781,
+  "rotate_z": 0,
+  "size_studs": [
+   1.09,
+   1.15,
+   2.2
+  ],
+  "sockets": {}
+ },
+ "taxi": {
+  "source": "_src/KayKit-City-Builder-Bits-1.0/addons/kaykit_city_builder_bits/Assets/gltf/car_taxi.gltf",
+  "scale": 11.726,
+  "rotate_z": 0,
+  "size_studs": [
+   4.91,
+   11.0,
+   5.09
+  ],
+  "sockets": {}
+ },
+ "house": {
+  "source": "_src/KayKit-City-Builder-Bits-1.0/addons/kaykit_city_builder_bits/Assets/gltf/building_A.gltf",
+  "scale": 2.5,
+  "rotate_z": 0,
+  "size_studs": [
+   5.0,
+   5.0,
+   4.12
+  ],
+  "sockets": {}
+ },
+ "door": {
+  "source": "_src/KayKit-Restaurant-Bits-1.0/addons/kaykit_restaurant_bits/Assets/gltf/door_A.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   4.0,
+   1.93,
+   7.0
+  ],
+  "sockets": {
+   "stand": [
+    0.0,
+    2.56,
+    0.0
+   ],
+   "hinge_side": "check in step 3"
+  }
+ },
+ "doorway": {
+  "source": "_src/KayKit-Restaurant-Bits-1.0/addons/kaykit_restaurant_bits/Assets/gltf/wall_doorway.gltf",
+  "scale": 2.5,
+  "rotate_z": 180,
+  "size_studs": [
+   10.0,
+   1.25,
+   10.0
+  ],
+  "sockets": {
+   "stand": [
+    0.0,
+    2.23,
+    0.0
+   ],
+   "hinge_side": "check in step 3"
+  }
+ },
+ "plate": {
+  "source": "_src/KayKit-Restaurant-Bits-1.0/addons/kaykit_restaurant_bits/Assets/gltf/plate.gltf",
+  "scale": 1.579,
+  "rotate_z": 180,
+  "size_studs": [
+   1.5,
+   1.5,
+   0.16
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "burger": {
+  "source": "_src/KayKit-Restaurant-Bits-1.0/addons/kaykit_restaurant_bits/Assets/gltf/food_burger.gltf",
+  "scale": 1.263,
+  "rotate_z": 180,
+  "size_studs": [
+   1.2,
+   1.2,
+   1.08
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.32
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "pizza": {
+  "source": "kenney_food/Models/GLB format/pizza.glb",
+  "scale": 2.376,
+  "rotate_z": 0,
+  "size_studs": [
+   2.0,
+   2.0,
+   0.1
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "mug": {
+  "source": "kenney_food/Models/GLB format/mug.glb",
+  "scale": 3.292,
+  "rotate_z": 0,
+  "size_studs": [
+   1.13,
+   0.94,
+   0.9
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.27
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "cake": {
+  "source": "kenney_food/Models/GLB format/cake-birthday.glb",
+  "scale": 2.503,
+  "rotate_z": 0,
+  "size_studs": [
+   1.6,
+   1.6,
+   0.91
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.27
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "bread": {
+  "source": "kenney_food/Models/GLB format/bread.glb",
+  "scale": 2.713,
+  "rotate_z": 0,
+  "size_studs": [
+   1.2,
+   0.99,
+   0.11
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "cookie": {
+  "source": "kenney_food/Models/GLB format/cookie.glb",
+  "scale": 3.186,
+  "rotate_z": 0,
+  "size_studs": [
+   0.7,
+   0.61,
+   0.16
+  ],
+  "sockets": {
+   "grip": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "note": "grip tuned in step 3"
+  }
+ },
+ "tree": {
+  "source": "kenney_nature/Models/GLTF format/tree_oak.glb",
+  "scale": 8.971,
+  "rotate_z": 0,
+  "size_studs": [
+   5.75,
+   6.64,
+   11.0
+  ],
+  "sockets": {}
+ },
+ "log": {
+  "source": "kenney_nature/Models/GLTF format/log.glb",
+  "scale": 5.634,
+  "rotate_z": 0,
+  "size_studs": [
+   1.32,
+   4.0,
+   0.98
+  ],
+  "sockets": {}
+ }
+}

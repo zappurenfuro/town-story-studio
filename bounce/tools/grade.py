@@ -18,6 +18,8 @@ import cv2
 import numpy as np
 
 PRESETS = {
+    "elm": dict(clarity=0.30, clarity_sigma=0.022, contrast=0.23, black=0.009, gamma=0.963, vibrance=0.32,
+                sat=1.022, warm=0.019, shadow_cool=0.025, green_damp=0.15, green_warm=0.05),
     # v2 (user 2026-11-18: "slightly brighter, slightly less contrast and saturation, don't change it a lot")
     "vivid": dict(clarity=0.35, clarity_sigma=0.022, contrast=0.30, black=0.012, gamma=0.93, vibrance=0.55,
                   sat=1.05, warm=0.04, shadow_cool=0.0, green_damp=0.3, green_warm=0.10),

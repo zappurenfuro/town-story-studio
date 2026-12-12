@@ -43,6 +43,7 @@ def bed(d):  # 112 bpm, C major I-V-vi-IV, marimba plucks + soft bass + shaker. 
     return out[:int(d * SR)]
 vo = load('audio/vo.wav'); n = int(float(sys.argv[1]) * SR) if len(sys.argv) > 1 else len(vo) + int(0.35 * SR); pad = lambda x: np.pad(x, (0, max(0, n - len(x))))[:n]; vo = pad(vo)
 mfile = next((f for f in sorted(glob.glob('audio/music.*'))), None)
+mfile = mfile if mfile and os.path.exists(mfile) else None
 music = pad(np.tile(load(mfile), 1 + n // max(1, len(load(mfile))))) if mfile else bed(n / SR)
 # ---- sound effects: assets/sfx samples first (name_0..k.wav random variant, or name.wav), synth SFX as fallback
 LIB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "sfx")

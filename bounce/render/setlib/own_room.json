@@ -1,0 +1,4 @@
+{"use": "living room at home: sofa, couch, rug, talking, watching, family inside the house, a real door to the outside (our own models)",
+ "look": "room", "surface": "wood", "ambience": ["amb_house", 34],
+ "regions": [[[-4.0, -5.75, 4.0, -0.25], "carpet"]],
+ "stage": [-12, -8, 12, 8], "lanes": [], "spots": []}

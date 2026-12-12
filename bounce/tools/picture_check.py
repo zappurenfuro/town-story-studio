@@ -18,9 +18,15 @@ import propinfo  # noqa: E402
 RENDERABLE_HELD = set(propinfo.HAND)            # hand items the renderer builds (proplib + phone/camera)
 
 
+OWN_AS = {"own_park": ("park", "playground"), "own_street": ("driveway", "school_front", "street"), "own_hall": ("school_hall", "hall"), "own_bedroom": ("bedroom",),
+          "own_dining": ("dining_room", "dining_room_desk"), "own_room": ("dining_room", "doctor_office", "living_room"), "own_cafe": ("cafeteria",), "own_white": ("baseplate",), "own_wedding": ("wedding_hall",), "own_office": ("office",), "own_hospital": ("hospital", "doctor_office"), "own_grad": ("graduation", "school_hall"), "own_court": ("courthouse",)}
+
+
 def _evidence(b):
     ev = set()
     ev.add("set:" + b.get("set", ""))
+    for _old in OWN_AS.get(b.get("set", ""), ()):                 # our own sets stand for the old ones they replaced
+        ev.add("set:" + _old)
     for p in b.get("props", []):
         for nm in {p.get("name"), p.get("prop")} - {None}:
             ev.add("prop:" + nm.lower())
@@ -81,6 +87,7 @@ def _evidence(b):
     life = b.get("life", [0, 0])
     if b.get("followers") or (life and sum(life) >= 6):
         ev.add("crowd")
+    ev |= {e.replace(":own_", ":") for e in ev if ":own_" in e}      # our own models count as the thing they are (own_pizza_slice = pizza_slice)
     return ev
 
 

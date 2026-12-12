@@ -80,10 +80,13 @@ def _visible_prop(p, t):
     return vis
 
 
+SEAT_PROPS = {"own_throne", "own_bench", "own_chair", "own_bed", "park_bench", "own_stairs", "own_curtain"}
+
+
 def _prop_boxes(S, t):
     out = []
     for p in S.props:
-        if p.get("kind") in ("box", "lib") and _visible_prop(p, t):
+        if p.get("kind") in ("box", "lib") and p.get("prop") not in SEAT_PROPS and _visible_prop(p, t):      # people sit in/on seat props
             x, y, z, yaw = _prop_at(p, t)
             sx, sy, sz = p["size"]
             if abs(((yaw + 45) % 180) - 45) > 45:          # turned ~90 deg: swap the footprint

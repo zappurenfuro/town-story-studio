@@ -11,6 +11,8 @@ plan.json); `python make_video.py demo` renders it. The steps are:
 6. Final.
 7. Post.
 
+> **Update 2026-12-12:** sets, props, held items and seats in this file are rendered in our own look (see `bounce/OWN_LOOK.md`): the names below still work, `own_look.py` maps them to own_* sets/models. Read OWN_LOOK.md for the real seat names, the door recipe and what to do when something is missing.
+
 ## 0. What every video needs (fixed decisions)
 
 | area | rule |

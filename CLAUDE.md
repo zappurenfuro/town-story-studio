@@ -54,6 +54,14 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - If the user gives their own script, use it word for word unless they ask for changes.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 
+## Our own look (default since 2026-12-12): read bounce/OWN_LOOK.md
+
+Sets, props, held items and interactions are our own low-poly models (own_park, own_street, own_room, own_dining, own_bedroom,
+own_hall, own_cafe, own_white). plan.json keeps the old names (`park`, `bench5`, `pizza_slice`, `door_leaf`): `bounce/tools/own_look.py`
+maps them at build time. People standing or sitting are perfectly still (`anim.STILL`). The hero door has no leaf in the set: the
+beat opens it with `own_look.leaf(set, "wN")`. Missing model or set? Make it (OWN_LOOK.md "Adding a model or a set"), never
+fall back to a floating box. `"look_pack": "classic"` in plan.json keeps the old look for an old story.
+
 ## Map
 
 | path | what |
@@ -64,6 +72,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `audio_tools/make_voice.py` | voices: edge (free, default), kokoro (free, offline), elevenlabs (key) |
 | `new_character.py`, `CHARACTERS.md` | making characters |
 | `bounce/STORY_PIPELINE.md` | all staging rules, sets, verbs, props, checks |
+| `bounce/OWN_LOOK.md`, `bounce/tools/own_look.py`, `assets3d/` | our own sets/models (the default look), how to add one |
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |

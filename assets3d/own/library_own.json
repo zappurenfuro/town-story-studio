@@ -1,0 +1,1375 @@
+{
+ "bench": {
+  "size_studs": [
+   5.4,
+   2.0,
+   3.75
+  ],
+  "tris": 440,
+  "sockets": {
+   "sit": [
+    0,
+    0.05,
+    1.45
+   ],
+   "stand": [
+    0,
+    2.2,
+    0
+   ]
+  }
+ },
+ "door_set": {
+  "size_studs": [
+   13,
+   0.95,
+   9.6
+  ],
+  "tris": 456,
+  "sockets": {
+   "hinge": [
+    2.31,
+    0,
+    0
+   ],
+   "open_axis": "z, negative angle swings toward +y",
+   "stand_front": [
+    0,
+    2.0,
+    0
+   ],
+   "stand_back": [
+    0,
+    -2.0,
+    0
+   ],
+   "opening": [
+    5.2,
+    7.4
+   ]
+  }
+ },
+ "throne": {
+  "size_studs": [
+   4.2,
+   3.8,
+   7.5
+  ],
+  "tris": 510,
+  "sockets": {
+   "sit": [
+    0,
+    0.25,
+    1.6
+   ],
+   "stand": [
+    0,
+    3.6,
+    0
+   ],
+   "armrest_z": 2.55
+  }
+ },
+ "pizza_slice": {
+  "size_studs": [
+   1.0,
+   1.2,
+   0.2
+  ],
+  "tris": 52,
+  "sockets": {
+   "grip": [
+    0,
+    0.75,
+    0.1
+   ],
+   "grip_yaw": 180,
+   "tip": [
+    0,
+    -0.6,
+    0.05
+   ],
+   "crust_edge": [
+    0,
+    0.62,
+    0.1
+   ]
+  }
+ },
+ "tree": {
+  "size_studs": [
+   5.5,
+   5.0,
+   8.4
+  ],
+  "tris": 148,
+  "sockets": {}
+ },
+ "house": {
+  "size_studs": [
+   17.6,
+   14.4,
+   12
+  ],
+  "tris": 508,
+  "sockets": {}
+ },
+ "lamp": {
+  "size_studs": [
+   1.8,
+   1.8,
+   8.3
+  ],
+  "tris": 216,
+  "sockets": {}
+ },
+ "bush": {
+  "size_studs": [
+   4.4,
+   2.8,
+   2.2
+  ],
+  "tris": 60,
+  "sockets": {}
+ },
+ "fence": {
+  "size_studs": [
+   6.0,
+   0.4,
+   3.1
+  ],
+  "tris": 616,
+  "sockets": {}
+ },
+ "bin": {
+  "size_studs": [
+   1.7,
+   1.7,
+   2.5
+  ],
+  "tris": 228,
+  "sockets": {}
+ },
+ "sofa": {
+  "size_studs": [
+   7.6,
+   3.2,
+   3.6
+  ],
+  "tris": 616,
+  "sockets": {
+   "sit_l": [
+    -2.0,
+    0.3,
+    2.0
+   ],
+   "sit_m": [
+    0.0,
+    0.3,
+    2.0
+   ],
+   "sit_r": [
+    2.0,
+    0.3,
+    2.0
+   ]
+  }
+ },
+ "coffee_table": {
+  "size_studs": [
+   4.4,
+   2.4,
+   1.7
+  ],
+  "tris": 220,
+  "sockets": {
+   "top_z": 1.7
+  }
+ },
+ "bookshelf": {
+  "size_studs": [
+   4.0,
+   1.2,
+   7.0
+  ],
+  "tris": 488,
+  "sockets": {}
+ },
+ "floor_lamp": {
+  "size_studs": [
+   2.0,
+   2.0,
+   6.5
+  ],
+  "tris": 252,
+  "sockets": {}
+ },
+ "rug": {
+  "size_studs": [
+   8.0,
+   5.5,
+   0.14
+  ],
+  "tris": 24,
+  "sockets": {}
+ },
+ "window": {
+  "size_studs": [
+   3.8,
+   0.4,
+   4.6
+  ],
+  "tris": 212,
+  "sockets": {}
+ },
+ "painting": {
+  "size_studs": [
+   2.8,
+   0.2,
+   2.0
+  ],
+  "tris": 68,
+  "sockets": {}
+ },
+ "locker": {
+  "size_studs": [
+   1.6,
+   1.5,
+   7.0
+  ],
+  "tris": 136,
+  "sockets": {}
+ },
+ "clock": {
+  "size_studs": [
+   2.7,
+   0.4,
+   2.7
+  ],
+  "tris": 208,
+  "sockets": {}
+ },
+ "noticeboard": {
+  "size_studs": [
+   5.0,
+   0.4,
+   3.2
+  ],
+  "tris": 116,
+  "sockets": {}
+ },
+ "hydrant": {
+  "size_studs": [
+   1.8,
+   1.3,
+   2.4
+  ],
+  "tris": 412,
+  "sockets": {}
+ },
+ "car": {
+  "size_studs": [
+   9.2,
+   4.2,
+   3.9
+  ],
+  "tris": 356,
+  "sockets": {}
+ },
+ "bed": {
+  "size_studs": [
+   7.4,
+   4.6,
+   3.2
+  ],
+  "tris": 264,
+  "sockets": {
+   "top_z": 2.6,
+   "head_x": -2.8
+  }
+ },
+ "nightstand": {
+  "size_studs": [
+   2.0,
+   1.8,
+   2.3
+  ],
+  "tris": 276,
+  "sockets": {}
+ },
+ "wardrobe": {
+  "size_studs": [
+   4.7,
+   2.1,
+   7.3
+  ],
+  "tris": 200,
+  "sockets": {}
+ },
+ "table": {
+  "size_studs": [
+   7.0,
+   3.2,
+   2.65
+  ],
+  "tris": 220,
+  "sockets": {
+   "top_z": 2.65
+  }
+ },
+ "chair": {
+  "size_studs": [
+   1.9,
+   1.9,
+   3.8
+  ],
+  "tris": 264,
+  "sockets": {
+   "sit": [
+    0,
+    0.1,
+    1.8
+   ]
+  }
+ },
+ "night_light": {
+  "size_studs": [
+   0.55,
+   0.3,
+   0.7
+  ],
+  "tris": 56,
+  "sockets": {}
+ },
+ "laptop": {
+  "size_studs": [
+   2.4,
+   1.6,
+   1.9
+  ],
+  "tris": 112,
+  "sockets": {}
+ },
+ "bike": {
+  "size_studs": [
+   0.5,
+   4.6,
+   3.4
+  ],
+  "tris": 452,
+  "sockets": {
+   "seat": [
+    0,
+    -1.0,
+    3.0
+   ]
+  }
+ },
+ "sneakers": {
+  "size_studs": [
+   1.6,
+   2.0,
+   0.8
+  ],
+  "tris": 264,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.4
+   ]
+  }
+ },
+ "marker": {
+  "size_studs": [
+   0.54,
+   0.54,
+   2.4
+  ],
+  "tris": 204,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.7
+   ]
+  }
+ },
+ "ticket": {
+  "size_studs": [
+   1.3,
+   0.7,
+   0.07
+  ],
+  "tris": 48,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.0
+   ]
+  }
+ },
+ "tray": {
+  "size_studs": [
+   2.0,
+   1.5,
+   0.7
+  ],
+  "tris": 352,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.0
+   ]
+  }
+ },
+ "mailbag": {
+  "size_studs": [
+   1.6,
+   0.8,
+   2.3
+  ],
+  "tris": 232,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    2.2
+   ]
+  }
+ },
+ "bread": {
+  "size_studs": [
+   1.2,
+   0.6,
+   0.9
+  ],
+  "tris": 76,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.0
+   ]
+  }
+ },
+ "mug": {
+  "size_studs": [
+   0.9,
+   1.1,
+   0.8
+  ],
+  "tris": 132,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.3
+   ]
+  }
+ },
+ "cookie": {
+  "size_studs": [
+   0.76,
+   0.76,
+   0.2
+  ],
+  "tris": 128,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.0
+   ]
+  }
+ },
+ "cake": {
+  "size_studs": [
+   2.3,
+   2.3,
+   2.1
+  ],
+  "tris": 392,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.0
+   ]
+  }
+ },
+ "teddy": {
+  "size_studs": [
+   1.1,
+   0.9,
+   1.6
+  ],
+  "tris": 220,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.6
+   ]
+  }
+ },
+ "rope": {
+  "size_studs": [
+   0.6,
+   5.0,
+   0.6
+  ],
+  "tris": 100,
+  "sockets": {
+   "grip": [
+    0,
+    -1.5,
+    0.0
+   ]
+  }
+ },
+ "bell_tower": {
+  "size_studs": [
+   6.2,
+   6.2,
+   20.1
+  ],
+  "tris": 584,
+  "sockets": {}
+ },
+ "bakery_boule": {
+  "size_studs": [
+   1.8914,
+   1.6626,
+   1.1145
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_baguette": {
+  "size_studs": [
+   2.9351,
+   0.6338,
+   0.5861
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_croissant": {
+  "size_studs": [
+   1.7991,
+   1.1873,
+   0.5993
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_bagel": {
+  "size_studs": [
+   1.2962,
+   1.18,
+   0.4335
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_bun": {
+  "size_studs": [
+   1.1102,
+   1.1302,
+   0.4639
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_cup": {
+  "size_studs": [
+   0.9633,
+   0.734,
+   0.623
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0.69,
+    0,
+    0.32
+   ]
+  },
+  "hand_offset": [
+   0,
+   0,
+   -1.0
+  ]
+ },
+ "bakery_plate": {
+  "size_studs": [
+   1.7733,
+   1.7757,
+   0.1918
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "bakery_board": {
+  "size_studs": [
+   2.8782,
+   1.5945,
+   0.0975
+  ],
+  "tris": 494,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "town_lounge": {
+  "size_studs": [
+   3.1368,
+   2.9376,
+   3.4542
+  ],
+  "tris": 490,
+  "sockets": {
+   "sit": [
+    0.0,
+    0.0504,
+    1.9866
+   ]
+  }
+ },
+ "town_sofa": {
+  "size_studs": [
+   7.8149,
+   3.5254,
+   3.5263
+  ],
+  "tris": 490,
+  "sockets": {
+   "sit": [
+    0.0,
+    0.3115,
+    2.1404
+   ]
+  }
+ },
+ "town_sideboard": {
+  "size_studs": [
+   5.4296,
+   1.7601,
+   2.6549
+  ],
+  "tris": 486,
+  "sockets": {
+   "surface": [
+    0.0,
+    0.0,
+    2.6733
+   ]
+  }
+ },
+ "town_lamp": {
+  "size_studs": [
+   1.9964,
+   2.13,
+   5.6745
+  ],
+  "tris": 487,
+  "sockets": {}
+ },
+ "town_endtable": {
+  "size_studs": [
+   2.0942,
+   2.0942,
+   1.702
+  ],
+  "tris": 424,
+  "sockets": {
+   "surface": [
+    0.0,
+    0.0,
+    1.702
+   ]
+  }
+ },
+ "town_vase": {
+  "size_studs": [
+   1.0879,
+   1.0881,
+   1.3537
+  ],
+  "tris": 490,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.56
+   ]
+  },
+  "hand_offset": [
+   0,
+   0,
+   -1.0
+  ]
+ },
+ "town_pillow": {
+  "size_studs": [
+   1.8056,
+   1.7711,
+   0.6103
+  ],
+  "tris": 490,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "town_radio": {
+  "size_studs": [
+   1.2054,
+   0.5719,
+   1.5388
+  ],
+  "tris": 490,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "town_desk": {
+  "size_studs": [
+   2.7378,
+   1.9278,
+   2.6591
+  ],
+  "tris": 488,
+  "sockets": {
+   "surface": [
+    0.0,
+    0.0,
+    2.6532
+   ]
+  }
+ },
+ "town_chair": {
+  "size_studs": [
+   1.7313,
+   1.9655,
+   3.1738
+  ],
+  "tris": 490,
+  "sockets": {
+   "sit": [
+    0.0,
+    0.1414,
+    1.7978
+   ]
+  }
+ },
+ "town_locker": {
+  "size_studs": [
+   1.4781,
+   1.9757,
+   6.903
+  ],
+  "tris": 480,
+  "sockets": {}
+ },
+ "town_board": {
+  "size_studs": [
+   5.1512,
+   2.0498,
+   6.0739
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "town_bag": {
+  "size_studs": [
+   1.6958,
+   0.8072,
+   1.464
+  ],
+  "tris": 490,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    1.43
+   ]
+  },
+  "hand_offset": [
+   0,
+   0,
+   -1.0
+  ]
+ },
+ "town_book": {
+  "size_studs": [
+   0.9425,
+   1.23,
+   0.0977
+  ],
+  "tris": 178,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_offset": [
+   0,
+   0.6,
+   -0.4
+  ]
+ },
+ "town_bottle": {
+  "size_studs": [
+   0.4182,
+   0.4182,
+   1.439
+  ],
+  "tris": 490,
+  "sockets": {
+   "grip": [
+    0,
+    0,
+    0.55
+   ]
+  },
+  "hand_offset": [
+   0,
+   0,
+   -1.0
+  ]
+ },
+ "town_clock": {
+  "size_studs": [
+   1.5916,
+   0.2852,
+   1.5916
+  ],
+  "tris": 378,
+  "sockets": {}
+ },
+ "town_bench": {
+  "size_studs": [
+   5.5982,
+   2.1011,
+   2.7537
+  ],
+  "tris": 490,
+  "sockets": {
+   "sit": [
+    0.0,
+    0.0813,
+    1.4592
+   ]
+  }
+ },
+ "town_streetlamp": {
+  "size_studs": [
+   1.3963,
+   1.2417,
+   9.9378
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "town_bin": {
+  "size_studs": [
+   1.5947,
+   1.5947,
+   2.2144
+  ],
+  "tris": 470,
+  "sockets": {}
+ },
+ "town_mailbox": {
+  "size_studs": [
+   1.8469,
+   1.7083,
+   4.1403
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "town_hydrant": {
+  "size_studs": [
+   1.6787,
+   1.4696,
+   2.3159
+  ],
+  "tris": 473,
+  "sockets": {}
+ },
+ "town_bollard": {
+  "size_studs": [
+   0.7029,
+   0.7029,
+   2.5704
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "town_rack": {
+  "size_studs": [
+   3.6482,
+   0.5328,
+   3.0747
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "town_stop": {
+  "size_studs": [
+   1.7018,
+   0.74,
+   8.8503
+  ],
+  "tris": 490,
+  "sockets": {}
+ },
+ "wedding_chair": {
+  "size_studs": [
+   1.9,
+   1.9,
+   3.5
+  ],
+  "tris": 308,
+  "sockets": {
+   "sit": [
+    0,
+    0.1,
+    1.8
+   ]
+  }
+ },
+ "flower_arch": {
+  "size_studs": [
+   9.0,
+   1.2,
+   10.4
+  ],
+  "tris": 576,
+  "sockets": {}
+ },
+ "runner": {
+  "size_studs": [
+   3.8,
+   24.0,
+   0.1
+  ],
+  "tris": 36,
+  "sockets": {}
+ },
+ "phone": {
+  "size_studs": [
+   1.25,
+   0.7,
+   2.2
+  ],
+  "tris": 56,
+  "sockets": {
+   "grip": [
+    0,
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "letter": {
+  "size_studs": [
+   1.6,
+   0.6,
+   2.1
+  ],
+  "tris": 84,
+  "sockets": {
+   "grip": [
+    0,
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "photo": {
+  "size_studs": [
+   2.3,
+   0.7,
+   1.8
+  ],
+  "tris": 140,
+  "sockets": {
+   "grip": [
+    0,
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "courthouse": {
+  "size_studs": [
+   32.0,
+   10.0,
+   18.7
+  ],
+  "tris": 1300,
+  "sockets": {}
+ },
+ "stage": {
+  "size_studs": [
+   26.0,
+   8.0,
+   12.4
+  ],
+  "tris": 308,
+  "sockets": {}
+ },
+ "hosp_bed": {
+  "size_studs": [
+   7.4,
+   4.6,
+   3.4
+  ],
+  "tris": 528,
+  "sockets": {
+   "top_z": 2.6,
+   "head_x": -2.8
+  }
+ },
+ "iv_stand": {
+  "size_studs": [
+   1.8,
+   1.8,
+   7.2
+  ],
+  "tris": 292,
+  "sockets": {}
+ },
+ "monitor": {
+  "size_studs": [
+   2.0,
+   1.2,
+   4.7
+  ],
+  "tris": 144,
+  "sockets": {}
+ },
+ "curtain": {
+  "size_studs": [
+   8.0,
+   0.5,
+   8.4
+  ],
+  "tris": 140,
+  "sockets": {}
+ },
+ "stairs": {
+  "size_studs": [
+   6.4,
+   9.6,
+   6.6
+  ],
+  "tris": 352,
+  "sockets": {}
+ },
+ "receipt": {
+  "size_studs": [
+   0.9,
+   0.6,
+   3.2
+  ],
+  "tris": 108,
+  "sockets": {
+   "grip": [
+    0,
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "town_cottage": {
+  "size_studs": [
+   26.88,
+   26.425,
+   19.096
+  ],
+  "tris": 3484,
+  "sockets": {}
+ },
+ "town_academy": {
+  "size_studs": [
+   33.243,
+   26.628,
+   15.687
+  ],
+  "tris": 1706,
+  "sockets": {}
+ },
+ "town_shop": {
+  "size_studs": [
+   24.843,
+   23.989,
+   13.5678
+  ],
+  "tris": 1994,
+  "sockets": {}
+ },
+ "town_elm": {
+  "size_studs": [
+   19.2136,
+   17.4664,
+   23.3034
+  ],
+  "tris": 7464,
+  "sockets": {}
+ },
+ "town_birch_tree": {
+  "size_studs": [
+   12.5942,
+   13.8417,
+   24.6219
+  ],
+  "tris": 9168,
+  "sockets": {}
+ },
+ "town_hedge": {
+  "size_studs": [
+   6.7688,
+   7.0966,
+   4.7137
+  ],
+  "tris": 3480,
+  "sockets": {}
+ },
+ "town_grass": {
+  "size_studs": [
+   2.6096,
+   2.179,
+   1.6794
+  ],
+  "tris": 420,
+  "sockets": {}
+ },
+ "town_urn": {
+  "size_studs": [
+   2.7774,
+   2.6575,
+   3.9175
+  ],
+  "tris": 2488,
+  "sockets": {}
+ },
+ "town_fence": {
+  "size_studs": [
+   7.329,
+   0.49,
+   3.892
+  ],
+  "tris": 408,
+  "sockets": {}
+ },
+ "town_fern": {
+  "size_studs": [
+   3.04,
+   2.7849,
+   3.6616
+  ],
+  "tris": 980,
+  "sockets": {}
+ },
+ "town_art": {
+  "size_studs": [
+   4.06,
+   0.21,
+   2.947
+  ],
+  "tris": 26,
+  "sockets": {}
+ },
+ "town_pendant": {
+  "size_studs": [
+   1.701,
+   1.701,
+   3.3355
+  ],
+  "tris": 340,
+  "sockets": {}
+ },
+ "town_shelf": {
+  "size_studs": [
+   3.759,
+   1.204,
+   6.384
+  ],
+  "tris": 1512,
+  "sockets": {}
+ },
+ "town_runner": {
+  "size_studs": [
+   7.42,
+   5.075,
+   0.0595
+  ],
+  "tris": 84,
+  "sockets": {}
+ },
+ "town_bed": {
+  "size_studs": [
+   5.6871,
+   7.3622,
+   3.5438
+  ],
+  "tris": 1880,
+  "sockets": {}
+ },
+ "town_nightstand": {
+  "size_studs": [
+   1.6835,
+   1.582,
+   1.9373
+  ],
+  "tris": 312,
+  "sockets": {}
+ },
+ "town_counter": {
+  "size_studs": [
+   9.73,
+   2.7475,
+   3.3985
+  ],
+  "tris": 576,
+  "sockets": {}
+ },
+ "town_cafe_table": {
+  "size_studs": [
+   2.688,
+   2.688,
+   2.583
+  ],
+  "tris": 348,
+  "sockets": {}
+ },
+ "town_cabinet": {
+  "size_studs": [
+   5.698,
+   1.54,
+   6.545
+  ],
+  "tris": 4944,
+  "sockets": {}
+ },
+ "town_curtain": {
+  "size_studs": [
+   8.176,
+   0.4807,
+   6.9813
+  ],
+  "tris": 1676,
+  "sockets": {}
+ },
+ "town_pinboard": {
+  "size_studs": [
+   5.425,
+   0.1715,
+   3.5
+  ],
+  "tris": 14,
+  "sockets": {}
+ }
+
+}

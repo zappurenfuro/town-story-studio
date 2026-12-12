@@ -11,6 +11,7 @@ Use in plan.json:
 # hold: the right arm points forward and the item sits upright in the fist, its front (+y) pointing away from the
 # body (grip computed by grip()). Optional per-item "grip" (x, y, z in arm space) / "hold_rot" overrides.
 PROPS = {
+    "pepper_mill": dict(size=(.76,.76,1.43),hand=True,grip=(0,.115,-1.54)),
     # hand props
     "controller":   dict(size=(1.4, 0.8, 0.45), hand=True),
     "mug":          dict(size=(0.9, 0.7, 0.9), hand=True),
@@ -91,6 +92,21 @@ PROPS = {
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
 }
+# our own low-poly models (assets3d/own, built by assets3d/make_samples.py): name -> (size studs, extra)
+for _n, _sz, _x in (("own_bench", (5.3, 1.9, 3.75), {}), ("own_door_wall", (13.0, 0.95, 9.6), {}), ("own_door_leaf", (4.5, 0.3, 7.0), {}),
+                    ("own_throne", (4.2, 3.8, 7.5), {}), ("own_pizza", (2.4, 2.4, 0.3), {}), ("own_tree", (5.5, 5.0, 8.4), {}),
+                    ("own_house", (17.6, 14.4, 12.0), {}), ("own_lamp", (1.8, 1.8, 8.3), {}), ("own_bush", (4.4, 2.8, 2.2), {}),
+                    ("own_fence", (6.0, 0.4, 3.1), {}), ("own_bin", (1.7, 1.7, 2.5), {}), ("own_pizza_slice", (1.0, 1.2, 0.25), {"hand": True, "grip": (0.0, 0.6, -0.4)})):
+    PROPS[_n] = dict(size=_sz, **_x)
+import json as _json, os as _os
+for _k, _v in _json.load(open(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), "assets3d", "own", "library_own.json"))).items():
+    PROPS.setdefault("own_" + _k, dict(size=tuple(_v["size_studs"])))      # every model of ours is a usable prop
+    if "hand_offset" in _v:
+        PROPS["own_" + _k].update(hand=True, grip=tuple(_v["hand_offset"]))
+FLAT, FIST = (0.0, 0.6, -0.4), (0.0, 0.0, -1.0)      # held own items: resting on top of the hand / gripped in the fist
+for _n, _g in (("marker", FIST), ("ticket", FLAT), ("tray", FLAT), ("mailbag", FIST), ("bread", FLAT), ("mug", FIST), ("cookie", FLAT), ("cake", (0.0, 0.6, -0.7)),
+               ("teddy", FIST), ("rope", FIST), ("sneakers", FIST), ("phone", FIST), ("letter", FIST), ("photo", FIST), ("town_bag", FIST), ("receipt", FIST)):
+    PROPS["own_" + _n].update(hand=True, grip=_g)
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
@@ -114,6 +130,19 @@ SEATS = {
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
+import ownsets                                 # our own sets: seats + solid boxes come from their layout
+for _s in ownsets.SETS:
+    SEATS[_s] = ownsets.seats(_s)
+    SURFACES[_s] = ownsets.solids(_s)
+SURFACES["own_dining"]["dining_table"] = (-3.5, -4.6, 3.5, -1.4, 2.65)       # props "on" the dining table
+
+# Saved sets may declare their furniture anchors alongside their staging bounds.
+import setinfo as _setinfo
+for _set_name, _meta in _setinfo.SETS.items():
+    if _meta.get("seats"):
+        SEATS.setdefault(_set_name, {}).update({key: tuple(value) for key, value in _meta["seats"].items()})
+    if _meta.get("surfaces"):
+        SURFACES.setdefault(_set_name, {}).update({key: tuple(value) for key, value in _meta["surfaces"].items()})
 
 
 def seat(set_name, name, props=()):
@@ -128,6 +157,12 @@ def seat(set_name, name, props=()):
                 x, y = p["pos"][0] + ox * c - oy * s, p["pos"][1] + ox * s + oy * c
                 return dict(x=x, y=y, yaw=p.get("yaw", 0), h=1.66)
         raise ValueError("sit on %r: the beat has no swing_set prop" % name)
+    if name == "throne":                       # an own_throne prop in the beat (sit socket (0, 0.25, 1.6))
+        for p in props:
+            if p.get("prop") == "own_throne":
+                c, s = math.cos(math.radians(p.get("yaw", 0))), math.sin(math.radians(p.get("yaw", 0)))
+                return dict(x=p["pos"][0] - 0.25 * s, y=p["pos"][1] + 0.25 * c, yaw=p.get("yaw", 0), h=1.6)
+        raise ValueError("sit on 'throne': the beat has no own_throne prop")
     x, y, yaw, h = SEATS[set_name][name]
     return dict(x=x, y=y, yaw=yaw, h=h)
 

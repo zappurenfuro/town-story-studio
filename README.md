@@ -1,105 +1,63 @@
-# Town Story Engine
+# Town Story Studio · v1
 
-Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
-Blocky characters in real Roblox clothing, bouncy animation, a narrator, one-word captions, fast cuts. You
-describe the idea; **Claude writes it, stages it, voices it and renders it** on your own computer.
+Make a vertical **“In This Town” animated short** in Blender. Stage a scene, time each action to a spoken word, and see the result before rendering the full reel. The project includes a connected town, smaller sets built for camera work, and skills for Claude Code and Codex.
 
-![The 33 characters that come with it](assets/cast_lineup.jpg)
+![Leo in the kitchen, a rain shower outside the shops, and the pepper handoff in the maze](docs/story.jpg)
 
-**Cost:** everything is free except Claude. You need a **Claude Pro plan** (or higher) to use Claude Code. Voices,
-music, Blender and all the tools are free.
+In [Miss Me Most](examples/miss_me_most/plan.json), a sneeze sends Leo to whoever misses him most. His sister disappears, and every attempt to reach her puts him back in his mother's kitchen. The editable example covers 22 beats and 934 frames at 24 fps.
 
----
+[Download v1](https://github.com/zappurenfuro/town-story-studio/releases/tag/v1.0.0) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md) · [Shot syntax](bounce/tools/plan_story.py)
 
-## Start here (about 15 minutes, no coding)
+## Get the first shots on screen
 
-New to all of this? **[TUTORIAL.md](TUTORIAL.md)** walks through every click, with what you'll see at each step.
+Use Python 3.10+, FFmpeg with ffprobe, and Blender. The town files were made with Blender 5.3. Run these commands from the extracted project folder. Use a fresh Python environment if you already have other Blender tools installed.
 
-### 1. Get Claude
-
-1. Get a Claude plan at **https://claude.ai** (Pro or higher includes Claude Code).
-2. Install the **Claude desktop app**: **https://claude.ai/download**, and sign in.
-
-### 2. Get this folder
-
-1. On this GitHub page, click the green **Code** button, then **Download ZIP**.
-2. Open your Downloads, right-click the ZIP, click **Extract All**, and put it somewhere easy, like your Desktop.
-
-### 3. Open it in Claude
-
-1. In the Claude app, click **Code** (top left).
-2. Choose this folder (the one with `README.md` in it) as your project folder.
-3. Type: **`set me up`** and press Enter.
-
-Claude checks your computer and installs what's missing: Python packages, FFmpeg (glues picture and sound
-together) and **Blender** (the free 3D program that draws the video). It explains each step and tells you if you
-need to click anything. Then it makes a short **test video** so you know it all works.
-
-### 4. Make videos
-
-Just talk to Claude:
-
-- *"Make a video: in this town, every time you lie, your nose grows."*
-- *"Give me 3 video ideas."*
-- *"Here's my script: ..."* (it uses your words exactly)
-- *"Make a new character: a gym coach with a beard."*
-
-Your finished video appears at `bounce/clips/<name>/out.mp4` (1080x1920, ready for Shorts / TikTok / Reels).
-
----
-
-## Free vs paid options
-
-| part | free option (default) | other options |
-|---|---|---|
-| the brain (script, staging) | (needs Claude Pro) | Claude API key also works in Claude Code |
-| voice | **Microsoft voices** via edge-tts: free, no account | **Kokoro**: free, offline, runs on your PC · **ElevenLabs**: best quality, free plan ~10 min/month, then paid |
-| music | a soft background bed is made for you | drop any instrumental in `audio/music.mp3` (free: YouTube Audio Library, pixabay.com/music) |
-| drawing the video | **Blender** (free) | |
-| characters | 33 included; mix and match into new ones | any Roblox item with a free Roblox API key ([CHARACTERS.md](CHARACTERS.md)) |
-
-Change the voice in `settings.json` (Claude can do it for you: *"use a girl's voice"*, *"switch to Kokoro"*).
-Keys you add (ElevenLabs, Roblox) go in `keys.env`, which never leaves your computer.
-
-**This project never asks for your Roblox password or browser cookie.** If any tool asks for your `.ROBLOSECURITY`
-cookie, don't give it: that's how accounts get stolen.
-
-## What your computer needs
-
-- Windows 10/11 or a Mac (Linux works too). Tested on Windows 11.
-- About 3 GB free space (Blender + this folder + renders).
-- Any normal computer works; a graphics card makes rendering faster. A 60-second video takes roughly 5-30 minutes
-  to render in full quality, depending on the computer.
-- Internet for the free voice (or use the offline Kokoro voice).
-
-## For the curious: doing it by hand
-
-Claude runs these for you, but you can too:
-
-```
-python setup_check.py --fix                         install / check everything
-python make_video.py demo                           test video -> bounce/clips/demo/out.mp4
-python make_video.py new my_video --text "In this town, ..."
-# write bounce/clips/my_video/plan.json  (format: top of bounce/tools/plan_story.py; example: examples/demo)
-python make_video.py voice my_video --target 30     narration + word timings
-python make_video.py check my_video                 fix every problem it lists
-python make_video.py preview my_video               quick look
-python make_video.py final my_video                 full quality
+```sh
+python -m pip install -r requirements.txt
+python setup_check.py
+python scripts/prepare_example.py
+python scripts/miss_me_preview.py 0 7 16
+python scripts/miss_me_sheet.py 0 7 16
 ```
 
-How it works: `plan.json` says, for each sentence, where it happens, who stands where and what they do on which
-word. The engine animates it with spring physics, picks camera shots, adds extras, footsteps and effects, and
-Blender renders it. Details: [bounce/STORY_PIPELINE.md](bounce/STORY_PIPELINE.md).
+Open `bounce/clips/miss_me_most/review.jpg`. The first test uses the included timings and needs no voice key. It renders a few silent frames from the kitchen, street and maze. The script copies the example into a working directory once and refuses to overwrite existing edits. If the machine is short on memory, run one shot at a time.
 
-## Problems?
+## Render a narrated Short
 
-Tell Claude what happened (*"it says Blender was not found"*). The `setup` skill knows the usual fixes. Or run
-`python setup_check.py` and read the `[MISSING]` lines.
+The release supplies the screenplay, timing data, staging, original score generator and caption settings. The example voice recording is separate. For your own take, read [the script](examples/miss_me_most/script.txt) into `bounce/clips/miss_me_most/audio/vo_raw.wav`. Without a local recording the voice command calls the configured online speech service. The default uses Edge TTS. ElevenLabs is optional, uses your own key and may cost credits.
 
-## License
+```sh
+python make_video.py voice miss_me_most --target 42
+python make_video.py check miss_me_most
+python make_video.py preview miss_me_most --music-db 17
+python make_video.py final miss_me_most --jobs 2 --music-db 17
+```
 
-The code and docs are MIT licensed (see [LICENSE](LICENSE)): use them, change them, make money with your videos.
-Included third-party assets keep their own terms: Roblox avatar items and models belong to Roblox and their
-creators (bundled so the tool works out of the box; use them under Roblox's terms); sound effects are from Kenney
-(CC0) and BigSoundBank (free, don't resell the raw sounds), see `assets/sfx/LICENSES.md`; ground textures are
-ambientCG (CC0); fonts Fredoka and Montserrat are SIL Open Font License. Not affiliated with Roblox.
+Review the sheets after the preview. A new reading changes the timings, so check the landing, the short jump and the pepper handoff. Adjust the beat actions and score if needed. The final MP4 is in `bounce/clips/miss_me_most/out.mp4` at 1080 × 1920. To remix without rendering the scene again, run `python make_video.py post miss_me_most --final --music-db 17`. GPU post uses CUDA and NVENC when available. The CPU path needs extra disk space.
+
+## Direct a new story
+
+Open this folder in Claude Code or copy the three town folders from [.claude/skills](.claude/skills) into your Codex skills directory. Review local scripts before running them. A good first request is
+
+> Use make-town-video. In this town every apology turns into a letter. Make a 30-second mystery in the classroom and the rainy street. Show me the letter changing hands. Start with a silent staging test and wait before using paid speech.
+
+| Skill | Job |
+| --- | --- |
+| [town-story-scripts](.claude/skills/town-story-scripts/SKILL.md) | Write a premise that can be shown with the available cast and props. |
+| [town-story-director](.claude/skills/town-story-director/SKILL.md) | Check story logic, prop continuity, framing and reactions. |
+| [make-town-video](.claude/skills/make-town-video/SKILL.md) | Stage the shots, prepare speech, render, caption and export. |
+
+## Explore Elm Park
+
+![Market Square after a shower](town/Town%20Library/Elm%20Park%20Households/After%20rain%2003.png)
+
+Open **town → Town Library → Elm Park Households → Elm Park After Rain.blend** for the connected town. Select **Weather settings** in collection 12 to change the mist, streetlights and sun angle. The [weather guide](town/Town%20Library/Elm%20Park%20Households/After%20Rain.md) and [asset browser guide](town/Town%20Library/Using%20Town%20Story.md) cover the alternate cameras, floor plans and asset catalog.
+
+The Blender world includes eight furnished households, the school, hospital, park and shops. The film renderer uses smaller sets and 111 individual GLB files in `assets3d/own`. Editing the town does not automatically update a shot. [elm_stage.py](assets3d/elm_stage.py) extracts the kitchen and bedroom units. [elm_weather.py](bounce/render/elm_weather.py) controls the shot-specific rain.
+
+## Origin and credits
+
+Based on [zappurenfuro/town-story-engine](https://github.com/zappurenfuro/town-story-engine), combining its main and fixes branches. Its earlier history comes from [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine). This is an independent creator project and has no affiliation with Roblox.
+
+The code and documentation retain the [MIT license](LICENSE). Use the original town assets in your own renders. Third-party items keep their own terms. See the [engine credits](ENGINE.md#license), [sound sources](assets/sfx/LICENSES.md) and [texture credits](assets/textures/LICENSES.md). The reference meshes include CC0 work by Kenney and Kay Lousberg, with notices in assets3d. Do not resell the raw sound library or assume that third-party character items, voices or music are cleared for every project. Keep settings.json, keys.env and production recordings local.
+

@@ -1,0 +1,25 @@
+{
+ "bench": {
+  "size_studs": [
+   5.4,
+   1.97,
+   3.76
+  ],
+  "tris": 924,
+  "tris_lod1": 276,
+  "tris_high": 135504,
+  "tex": "1024px BC(+AO)/ORM/N",
+  "sockets": {
+   "sit": [
+    0,
+    0.05,
+    1.45
+   ],
+   "stand": [
+    0,
+    2.2,
+    0
+   ]
+  }
+ }
+}

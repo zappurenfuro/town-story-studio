@@ -14,3 +14,9 @@ FILMING_NOTES.md
 
 # deliverables
 *.mp4
+
+*.blend[0-9]*
+.env
+.env.*
+assets/music/*
+finals/

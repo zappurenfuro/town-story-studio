@@ -1,0 +1,31 @@
+{
+  "use": "Linden • shared bunk room",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -8,
+    -0.36,
+    8,
+    7.4
+  ],
+  "lanes": [],
+  "spots": [],
+  "regions": [],
+  "surfaces": {
+    "bunk": [
+      1,
+      -9.29,
+      9.45,
+      -4.54,
+      7.57
+    ],
+    "writing": [
+      -9.86,
+      -9.25,
+      -3.92,
+      -6.48,
+      2.84
+    ]
+  }
+}

@@ -54,6 +54,7 @@ import crowd  # noqa: E402
 import setinfo  # noqa: E402
 import propinfo  # noqa: E402
 import use as U  # noqa: E402
+import own_look  # noqa: E402
 
 F = anim.F30
 FPS = 24
@@ -509,6 +510,7 @@ def build_beat(plan, i):
     global BELLY
     BELLY = plan.p.get("belly", True)
     b = plan.p["beats"][i]
+    own_look.apply(b, plan.p)                      # our own sets/models (opt out: "look_pack": "classic")
     autoface(b)
     noun_shots(b)
     f0, f1 = frames_of(b["_t0"], b["_t1"])
@@ -567,6 +569,11 @@ def build_beat(plan, i):
             fall_now(S, a, t, face=d.get("face", "love"), direction=d.get("direction", 1))
             S.effect(t, "sfx", name="thud", gain=d.get("gain", 0.8))
             falls.append((t, a))
+        elif verb in ("sneeze", "blink_in", "blink_step") or (verb=="give" and d.get("style")=="pass_pepper"):
+            from elm_actions import act
+            if d.get("to"): busy.add(d["to"])
+            act(S, actors, a, t, d, dur)
+            reactions.append((t,a))
         elif verb == "drop":
             h = d.get("height", 8.0)
             drop_from(a, max(0.0, t - d.get("time", 0.7)), t, h)
@@ -682,14 +689,14 @@ def build_beat(plan, i):
             if on == "floor":
                 st_ = dict(h=0.0)
             else:
-                st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
+                st_ = propinfo.seat(b.get("set", "baseplate"), on, list(S.props) + list(b.get("props", [])))
             st_["box"] = False
             # "seated": true = already sitting when the beat starts (the same people continue from the previous beat):
             # the sit-down finishes before t=0, so nothing re-sits at every cut
             done = SI.sit(a, -1.6 if d.get("seated") else t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
-            SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur, amp=d.get("sway", 0.35))   # "sway": 0 = dead still, 1 = full rock
+            SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur, amp=d.get("sway", 0.0 if anim.STILL else 0.35))   # "sway": 0 = dead still, 1 = full rock
             reactions.append((t, a))
         elif verb == "stand":
             SI.stand_up(a, t, face=d.get("face"))

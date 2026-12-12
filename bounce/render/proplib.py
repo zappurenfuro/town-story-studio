@@ -3,7 +3,9 @@ core/propinfo.py. Every builder makes its parts around a root empty: base at z =
 
     root = build("cookie_jar")            # -> empty with the parts parented to it
 """
+import json
 import math
+import os
 import random
 
 import bmesh
@@ -956,7 +958,74 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "bassinet statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 
 
+_A3D = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "assets3d")
+OWN_DIR = os.path.join(_A3D, "own")
+REAL_DIR = os.path.join(_A3D, "real", "pack")      # realistic sculpted pack (assets3d/real/make_real.py): real_<name>.glb
+
+
+_OWN_SRC = {}      # name -> objects of the first import, copied for every further placement
+
+
+def _own(name, parent):
+    """Our own low-poly models (assets3d/own/own_*.glb, built by assets3d/make_samples.py). Held (parent given): the
+    model is shifted so its `grip` socket (assets3d/own/library_own.json) sits at the fist."""
+    if parent is None and name in _OWN_SRC:         # placed props: linked copies of the first import (shared meshes, fast)
+        src, new, root = _OWN_SRC[name], {}, bpy.data.objects.new("prop_" + name, None)
+        bpy.context.scene.collection.objects.link(root)
+        for o in src:
+            c = o.copy(); bpy.context.scene.collection.objects.link(c); new[o] = c
+        for o, c in new.items():
+            c.parent = new.get(o.parent, root)
+        return root
+    d = REAL_DIR if name.startswith("real_") else OWN_DIR
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=os.path.join(d, name + ".glb"))
+    new = [o for o in bpy.data.objects if o not in before and o.name in bpy.context.view_layer.objects]
+    root = bpy.data.objects.new("prop_" + name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for o in new:
+        if o.parent is None or o.parent not in new:
+            o.parent = root
+    if parent is None:
+        _OWN_SRC[name] = new
+    if parent is not None:
+        sock = json.load(open(os.path.join(d, "library_real.json" if d == REAL_DIR else "library_own.json"))).get(name.split("_", 1)[1], {}).get("sockets", {})
+        g = sock.get("grip")
+        if g:       # inner empty: turn the model by grip_yaw about its own vertical axis, grip point lands on the fist
+            yaw = math.radians(sock.get("grip_yaw", 0.0))
+            c, s_ = math.cos(yaw), math.sin(yaw)
+            inner = bpy.data.objects.new("grip_" + name, None)
+            bpy.context.scene.collection.objects.link(inner)
+            inner.parent = root
+            inner.rotation_euler = (0, 0, yaw)
+            inner.location = (-(g[0] * c - g[1] * s_), -(g[0] * s_ + g[1] * c), -g[2])
+            for o in new:
+                if o.parent == root:
+                    o.parent = inner
+        root.parent = parent
+    return root
+
+
+def pepper_mill(k):
+    """Turned pepper mill with a steel crown, peppercorn window and cream inlay."""
+    r=random.Random(48)
+    for z0,z1,a,b,col in [(0,.1,.376,.376,"#352124"),(.10,.2,.37,.318,"#c2572c"),
+            (.2,.57,.32,.279,"#7c402a"),(.57,.82,.28,.211,"#be512c"),(.82,.96,.211,.278,"#cf6632"),
+            (.96,1.025,.306,.312,"#f4cf84"),(1.025,1.137,.322,.365,"#353444"),(1.137,1.298,.365,.314,"#637080"),
+            (1.298,1.36,.312,.224,"#b8c2d1"),(1.36,1.428,.082,.081,"#daa042")]:
+        k.cyl(a,z1-z0,(0,0,(z1+z0)/2),col,r2=b,bevel=.012)
+    for i in range(5):
+        for j in range(14):
+            a=math.tau*(j+.45*(i%2))/14
+            k.sphere(.049,((.304-i*.009)*math.cos(a),(.304-i*.009)*math.sin(a),.236+i*.073),r.choice(["#311e15","#604331","#211c19"]))
+    for z,r in [(0.19,.312),(.57,.279),(.945,.27)]:
+        k.torus(r,.021,(0,0,z),"#ffdfa2")
+
+BUILDERS["pepper_mill"]=pepper_mill
+
 def build(name, parent=None):
+    if name.startswith(("own_", "real_")):
+        return _own(name, parent)
     k = Kit("prop_" + name)
     BUILDERS[name](k)
     if parent is not None:

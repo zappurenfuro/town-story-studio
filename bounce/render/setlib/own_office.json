@@ -1,0 +1,18 @@
+{
+ "use": "office (own models)",
+ "look": "room",
+ "surface": "carpet",
+ "ambience": [
+  "amb_house",
+  30
+ ],
+ "regions": [],
+ "stage": [
+  -16,
+  -6,
+  16,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -1,0 +1,38 @@
+{
+  "use": "Cypress kitchen • Elm Park baking island and pantry",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -8,
+    -0.36,
+    8,
+    7.4
+  ],
+  "lanes": [],
+  "spots": [],
+  "regions": [],
+  "surfaces": {
+    "island": [
+      -4,
+      -6.4,
+      5.1,
+      -2.18,
+      3.24
+    ],
+    "pantry": [
+      3.24,
+      -9.56,
+      11,
+      -7.81,
+      7.17
+    ],
+    "cooker": [
+      -10.27,
+      -9.69,
+      2.48,
+      -7,
+      3.35
+    ]
+  }
+}

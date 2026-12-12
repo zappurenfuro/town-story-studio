@@ -543,6 +543,8 @@ def sit_idle(a, t0, t1, amp=1.0):
     amp scales the sway (1.0 = the full +-5 deg; stories use less: a person eating dinner is not rocking).
     """
     use_hip_pivot(a)
+    if anim.STILL:
+        return t1
     h1, h2 = (x * F for x in P["sway_half_fr"])
     A = P["sway_roll"] * amp
     k = P["sway_sharp"]
@@ -584,7 +586,7 @@ def hold(a, t0, t1, kind="alive", roll=None):
         t0 = attitude(a, t0, roll)
     a.hold(t0)
     a.hold(t1)
-    if kind == "dead":
+    if kind == "dead" or anim.STILL:
         return t1
     seated = _v(a, "lleg.swing", t0) > 45
     env = _layer_window(t0, t1, P["alive_ramp_fr"] * F)

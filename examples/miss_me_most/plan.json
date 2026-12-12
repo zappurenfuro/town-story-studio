@@ -1,0 +1,1819 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "mom": "mom",
+    "tutor": "teacher"
+  },
+  "polish": "soft_outline",
+  "beats": [
+    {
+      "text": "In this town, sneeze and you land beside whoever misses you most.",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mom": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "blink_in",
+          "at": 0,
+          "height": 3.18,
+          "time": 0.365
+        },
+        {
+          "who": "mom",
+          "do": "shock",
+          "at": 0.237
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 1.16,
+          "pepper": false,
+          "warp": false
+        },
+        {
+          "who": "mom",
+          "do": "pose",
+          "at": 1.53,
+          "pose": "shrug",
+          "face": "happy",
+          "keep": true
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 2.3,
+          "turn": 19
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 2.71,
+          "face": "confused"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": -17,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "follow": true,
+          "kick": 0.37
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 0.761,
+          "az": -25,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 1.16
+        },
+        {
+          "on": [
+            "leo",
+            "mom"
+          ],
+          "size": "medium",
+          "at": 1.702,
+          "az": 1,
+          "world_az": true,
+          "height": "chest",
+          "move": "pull",
+          "amount": 0.16
+        },
+        {
+          "on": "mom",
+          "size": "close",
+          "at": 2.838,
+          "az": 28,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "I sneezed halfway through my math test.",
+      "set": "town_classroom",
+      "place": {
+        "leo": [
+          0,
+          -0.61,
+          -21
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "homework"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "worried"
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 0.26,
+          "nod": 24
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 1.836,
+          "pepper": false,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": 8,
+          "world_az": true,
+          "height": "high",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 1.02,
+          "az": -18,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 1.82
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Mom. I'd been gone eleven minutes.",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mom": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "blink_in",
+          "at": 0,
+          "height": 1.61,
+          "time": 0.285
+        },
+        {
+          "who": "mom",
+          "do": "wave",
+          "at": 0.26
+        },
+        {
+          "who": "leo",
+          "do": "pose",
+          "at": 0.907,
+          "pose": "facepalm",
+          "face": "confused",
+          "keep": true
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "mom",
+            "leo"
+          ],
+          "size": "medium",
+          "at": "w0",
+          "az": -5,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "pose_at": 0.324
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 0.847,
+          "az": -4,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "signs": [
+        {
+          "over": "mom",
+          "text": "11 MIN",
+          "color": "#247d8a",
+          "name": "count",
+          "size": 0.58,
+          "z": 6.86,
+          "sfx": false
+        }
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "My little sister Mia thought that was hilarious.",
+      "set": "elm_linden",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mia": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "pose",
+          "at": 0,
+          "pose": "hips",
+          "face": "angry",
+          "keep": true
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "at": 0.19,
+          "xy": [
+            -2.19,
+            1
+          ],
+          "face": "grin"
+        },
+        {
+          "who": "mia",
+          "do": "pose",
+          "at": 1.163,
+          "pose": "cover",
+          "face": "joy",
+          "keep": true
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": 1.325
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mia"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": -10,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "mia",
+          "size": "close",
+          "at": 1.052,
+          "az": 23,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 1.42
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Then, on Tuesday, she disappeared.",
+      "set": "elm_linden",
+      "place": {
+        "mia": [
+          2.18,
+          1,
+          21
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "wave",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "vanish",
+          "at": 1.143
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "at": 0,
+          "az": -7,
+          "world_az": true,
+          "height": "chest",
+          "move": "pull",
+          "amount": 0.16,
+          "punch": 1.11
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "sfx": [
+        [
+          "rise",
+          0.21,
+          0.34
+        ]
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "For three days I tried to sneeze my way to her.",
+      "set": "elm_linden",
+      "place": {
+        "leo": [
+          0,
+          1.14,
+          -19
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "teary"
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 0.16,
+          "nod": 18
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 1.901,
+          "pepper": true,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": -5,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 1.11,
+          "az": 14,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "signs": [
+        {
+          "over": "leo",
+          "text": "DAY 3",
+          "color": "#ae4838",
+          "name": "count",
+          "size": 0.58,
+          "z": 6.86,
+          "sfx": false
+        }
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "I tried at school.",
+      "set": "town_classroom",
+      "place": {
+        "leo": [
+          0,
+          0.08,
+          14
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 0.712,
+          "pepper": true,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": -6,
+          "world_az": true,
+          "height": "ground",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 0.689
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "I tried across town.",
+      "set": "town_high_street",
+      "place": {
+        "leo": [
+          0,
+          -18.62,
+          -23
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 0.84,
+          "pepper": true,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": 9,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 0.804
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#b4c9d4",
+          "start": 10,
+          "scale": 39,
+          "max": 0.38
+        },
+        "weather": "shower",
+        "sun": {
+          "energy": 1.79,
+          "angle": 14,
+          "color": "#ffefdc"
+        },
+        "ambient": {
+          "color": "#becce4",
+          "strength": 0.77
+        },
+        "sky": [
+          [
+            0,
+            "#d3dce3"
+          ],
+          [
+            0.29,
+            "#919fab"
+          ],
+          [
+            0.8,
+            "#687a8b"
+          ]
+        ],
+        "sat": 0.9
+      }
+    },
+    {
+      "text": "Every single time, Mom.",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mom": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "blink_in",
+          "at": 0,
+          "height": 1.824,
+          "time": 0.27
+        },
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "down"
+        },
+        {
+          "who": "mom",
+          "do": "pose",
+          "at": 0.15,
+          "pose": "cover",
+          "face": "teary",
+          "keep": true
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0.48,
+          "face": "worried"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "mom",
+            "leo"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 3,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "pose_at": 0.312
+        },
+        {
+          "on": "mom",
+          "size": "close",
+          "at": 0.778,
+          "az": 19,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "On try forty-three, I only moved six inches.",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mom": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "mom",
+          "do": "pose",
+          "at": 0,
+          "pose": "cover",
+          "face": "teary",
+          "keep": true
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 1.208,
+          "pepper": true,
+          "warp": false
+        },
+        {
+          "who": "leo",
+          "do": "blink_step",
+          "at": 1.345,
+          "dx": 0.58
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 1.807,
+          "nod": 24
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mom",
+            "prop:count"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 0,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": [
+            "leo",
+            "mom"
+          ],
+          "size": "medium",
+          "at": 1.002,
+          "az": -17,
+          "world_az": true,
+          "height": "high",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 1.36
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "signs": [
+        {
+          "over": "leo",
+          "text": "TRY 43",
+          "color": "#ba5730",
+          "name": "count",
+          "size": 0.58,
+          "z": 6.86,
+          "sfx": false
+        }
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Wait. Could she still miss me if she was holding me?",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -1.89,
+          1,
+          -44
+        ],
+        "mom": [
+          1.89,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "down"
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0.68,
+          "face": "happy"
+        },
+        {
+          "who": "mom",
+          "do": "pose",
+          "at": 0.82,
+          "pose": "shrug",
+          "face": "confused",
+          "keep": true
+        },
+        {
+          "who": "leo",
+          "do": "nod",
+          "at": 1.667
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 0,
+          "az": -16,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "mom",
+          "size": "medium",
+          "at": 0.974,
+          "az": 19,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 1.781,
+          "az": -8,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "I hugged Mom. Don't let go.",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -1.105,
+          1,
+          -44
+        ],
+        "mom": [
+          1.105,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "down"
+        },
+        {
+          "who": "leo",
+          "do": "hug",
+          "at": 0.167,
+          "to": "mom",
+          "until": 1.9,
+          "face": "teary"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mom"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 0,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": [
+            "leo",
+            "mom"
+          ],
+          "size": "close",
+          "at": 0.909,
+          "az": -13,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "contacts": [
+        [
+          "leo",
+          "mom",
+          0,
+          "end"
+        ]
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "One sniff of pepper, and...",
+      "set": "elm_cypress",
+      "place": {
+        "leo": [
+          -1.105,
+          1,
+          -44
+        ],
+        "mom": [
+          1.105,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hug",
+          "at": 0,
+          "to": "mom",
+          "until": 1.53,
+          "face": "worried"
+        },
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "down"
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 1.123,
+          "pepper": true,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mom"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 11,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 1.097
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "contacts": [
+        [
+          "leo",
+          "mom",
+          0,
+          "end"
+        ]
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Leo? You brought pepper?",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mia": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "blink_in",
+          "at": 0,
+          "height": 1.35,
+          "time": 0.234
+        },
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "at": 0,
+          "face": "shock"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "at": 0.472,
+          "xy": [
+            -2.18,
+            1
+          ],
+          "face": "happy"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "mia",
+            "leo"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": -6,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "pose_at": 0.292
+        },
+        {
+          "on": "mia",
+          "size": "close",
+          "at": 0.611,
+          "az": 27,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "Mia was trapped in the old maze.",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mia": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "worried"
+        },
+        {
+          "who": "mia",
+          "do": "pose",
+          "at": 0,
+          "pose": "hands_on_head",
+          "face": "worried",
+          "keep": true
+        },
+        {
+          "who": "mia",
+          "do": "look",
+          "at": 0.716,
+          "turn": -23
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mia"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 9,
+          "world_az": true,
+          "height": "high",
+          "move": "pull",
+          "amount": 0.16
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 1.134,
+          "az": -10,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "She'd been trying to sneeze since Tuesday.",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          -2.18,
+          1,
+          -44
+        ],
+        "mia": [
+          2.18,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "confused"
+        },
+        {
+          "who": "mia",
+          "do": "sneeze",
+          "at": 0.702,
+          "pepper": false,
+          "warp": false
+        },
+        {
+          "who": "mia",
+          "do": "pose",
+          "at": 1.166,
+          "pose": "shrug",
+          "face": "teary",
+          "keep": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "at": 0,
+          "az": 21,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "at": 1.096,
+          "az": -7,
+          "world_az": true,
+          "height": "chest",
+          "move": "pull",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "I gave her the pepper.",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          -1.99,
+          1,
+          -44
+        ],
+        "mia": [
+          1.99,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "at": 0,
+          "face": "worried"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "happy"
+        },
+        {
+          "who": "leo",
+          "do": "give",
+          "at": 0.499,
+          "to": "mia",
+          "style": "pass_pepper",
+          "item": "pepper_mill"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "leo",
+            "mia"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 2,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 0.49
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "One tiny sneeze,",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          -1.99,
+          1,
+          -44
+        ],
+        "mia": [
+          1.99,
+          1,
+          44
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "up"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "happy"
+        },
+        {
+          "who": "mia",
+          "do": "sneeze",
+          "at": 0.852,
+          "pepper": true,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "at": 0,
+          "az": -4,
+          "world_az": true,
+          "height": "chest",
+          "move": "pull",
+          "amount": 0.16,
+          "punch": 0.832
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "and Mom had her little girl back.",
+      "set": "elm_cypress",
+      "place": {
+        "mia": [
+          -1.105,
+          1,
+          -43
+        ],
+        "mom": [
+          1.105,
+          1,
+          43
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "blink_in",
+          "at": 0,
+          "height": 1.36,
+          "time": 0.274
+        },
+        {
+          "who": "mia",
+          "do": "hold",
+          "at": 0,
+          "item": "pepper_mill",
+          "arm": "down"
+        },
+        {
+          "who": "mia",
+          "do": "hug",
+          "at": 0.478,
+          "to": "mom",
+          "until": 1.84,
+          "face": "joy"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "mia",
+            "mom"
+          ],
+          "size": "medium",
+          "at": 0,
+          "az": 2,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "pose_at": 0.3
+        },
+        {
+          "on": [
+            "mia",
+            "mom"
+          ],
+          "size": "close",
+          "at": 0.922,
+          "az": 14,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "contacts": [
+        [
+          "mia",
+          "mom",
+          0,
+          "end"
+        ]
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Now it was my turn.",
+      "set": "maze_hall",
+      "place": {
+        "leo": [
+          0,
+          1,
+          19
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0,
+          "face": "happy"
+        },
+        {
+          "who": "leo",
+          "do": "sneeze",
+          "at": 0.857,
+          "pepper": false,
+          "warp": true
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "at": 0,
+          "az": -6,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 0.85
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#365a71",
+          "start": 9,
+          "scale": 35,
+          "max": 0.56
+        },
+        "weather": "mist",
+        "ambient": {
+          "color": "#97aec9",
+          "strength": 0.53
+        },
+        "bloom": 0.24,
+        "sat": 0.97
+      }
+    },
+    {
+      "text": "Guess who missed me most.",
+      "set": "town_classroom",
+      "place": {
+        "leo": [
+          0,
+          0.05,
+          -23
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "blink_in",
+          "at": 0,
+          "height": 1.73,
+          "time": 0.294
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "at": 0.52,
+          "face": "confused"
+        },
+        {
+          "who": "leo",
+          "do": "look",
+          "at": 0.674,
+          "turn": -29
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "at": 0,
+          "az": 11,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "pose_at": 0.36,
+          "kick": 0.29
+        },
+        {
+          "on": "leo",
+          "size": "xclose",
+          "at": 0.744,
+          "az": -16,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    },
+    {
+      "text": "Question four, Leo.",
+      "set": "town_classroom",
+      "place": {
+        "tutor": [
+          0,
+          -4.232,
+          18
+        ]
+      },
+      "do": [
+        {
+          "who": "tutor",
+          "do": "hold",
+          "at": 0,
+          "item": "homework"
+        },
+        {
+          "who": "tutor",
+          "do": "face",
+          "at": 0,
+          "face": "smug"
+        },
+        {
+          "who": "tutor",
+          "do": "nod",
+          "at": 0.616
+        }
+      ],
+      "shots": [
+        {
+          "on": "tutor",
+          "size": "medium",
+          "at": 0,
+          "az": -9,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16,
+          "punch": 0.396
+        },
+        {
+          "on": "tutor",
+          "size": "close",
+          "at": 0.995,
+          "az": 15,
+          "world_az": true,
+          "height": "chest",
+          "move": "push",
+          "amount": 0.16
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "look": {
+        "haze": {
+          "color": "#ffdebf",
+          "start": 15,
+          "scale": 32,
+          "max": 0.112
+        },
+        "bloom": 0.192,
+        "exposure": 0.125,
+        "sat": 0.94
+      }
+    }
+  ]
+}

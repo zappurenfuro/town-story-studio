@@ -1,0 +1,4 @@
+{"use": "neighbourhood street: sidewalk, road, parked cars, houses both sides, walking to school, outside the house (our own models)",
+ "look": "day", "surface": "concrete", "ambience": ["amb_street", 30],
+ "regions": [[[-400, 6, 400, 80], "grass"], [[-400, -80, 400, -22], "grass"]],
+ "stage": [-30, -3.5, 30, 5.5], "lanes": [[-70, -1.0, 70, -1.0], [-70, 3.5, 70, 3.5]], "spots": [[-14, 1.0, 0], [16, 2.0, 180]]}

@@ -1,0 +1,28 @@
+{
+ "use": "bedroom at home: bed, sleeping, night light, wardrobe, talking in the room (our own models)",
+ "look": "room",
+ "surface": "wood",
+ "ambience": [
+  "amb_house",
+  34
+ ],
+ "regions": [
+  [
+   [
+    -6.0,
+    -5.0,
+    6.0,
+    0.0
+   ],
+   "carpet"
+  ]
+ ],
+ "stage": [
+  -10,
+  -7,
+  10,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

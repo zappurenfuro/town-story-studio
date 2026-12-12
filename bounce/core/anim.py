@@ -37,6 +37,7 @@ CHANNELS = {
 }
 DEFAULT = {"root.ground": 1.0}
 F30 = 1 / 30.0
+STILL = True   # standing/sitting characters hold perfectly still (no idle drift, no sway); False restores the old micro-motion
 CAM_FLOOR = 0.3   # lowest camera height (studs)
 # (period s, damping ratio) per group; measured: body period 5-6 fr, zeta ~0.5 (16-20 % overshoot, 1 visible
 # oscillation, still in 3-6 fr); heads overshoot most and arrive last; arms period ~10 fr for gestures.

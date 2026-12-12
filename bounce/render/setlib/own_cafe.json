@@ -1,0 +1,17 @@
+{
+ "use": "school cafeteria: lunch tables, chairs, trays, lunchtime",
+ "look": "hall",
+ "surface": "tile",
+ "ambience": [
+  "amb_school_hall",
+  34
+ ],
+ "stage": [
+  -26,
+  -1.5,
+  26,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -30,7 +30,7 @@ def _layer(size, live, t, fps):
     box = img.getchannel("A").getbbox()
     if box is None:
         return None
-    return np.asarray(img.crop(box)), box[0], box[1]
+    return np.array(img.crop(box), copy=True), box[0], box[1]
 
 
 def run(pairs, caps, fps, preset, silent, sheet_dir, sheet_cols=8, sheet_w=120):

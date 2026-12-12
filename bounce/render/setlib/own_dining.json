@@ -1,0 +1,17 @@
+{
+ "use": "dining room at home: dinner table with chairs, family meals, a real door (our own models)",
+ "look": "room",
+ "surface": "wood",
+ "ambience": [
+  "amb_house",
+  34
+ ],
+ "stage": [
+  -12,
+  -8,
+  12,
+  8
+ ],
+ "lanes": [],
+ "spots": []
+}

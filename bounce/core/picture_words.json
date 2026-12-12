@@ -312,7 +312,9 @@
     "staircase"
    ],
    "need": [
-    "prop:stairs"
+    "prop:stairs",
+    "prop:stp1",
+    "prop:own_stairs"
    ]
   },
   {
@@ -806,7 +808,9 @@
    ],
    "need": [
     "set:doctor_office",
-    "verb:scoop"
+    "verb:scoop",
+    "set:own_hospital",
+    "set:hospital"
    ]
   },
   {
@@ -817,7 +821,9 @@
     "groom"
    ],
    "need": [
-    "prop:wedding_arch"
+    "prop:wedding_arch",
+    "set:own_wedding",
+    "set:wedding_hall"
    ]
   },
   {
@@ -888,7 +894,10 @@
    "need": [
     "verb:photo",
     "prop:shelf_photo",
-    "held:camera"
+    "held:camera",
+    "held:photo",
+    "prop:photo",
+    "prop:pic1"
    ]
   },
   {
@@ -1060,7 +1069,9 @@
     "curtain"
    ],
    "need": [
-    "prop:curtains"
+    "prop:curtains",
+    "prop:cur1",
+    "prop:own_curtain"
    ]
   }
  ]

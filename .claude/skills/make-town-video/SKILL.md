@@ -10,20 +10,37 @@ the video, this part takes a while"). Never show them JSON or code unless they a
 
 ## Work from the engine folder, and the rules learned the hard way
 
-Every command below runs from the engine folder (the one holding `make_video.py`). Read its `CLAUDE.md` "Hard rules" before staging. Short version:
+Run from the Town Story Studio folder containing make_video.py. Read its `CLAUDE.md` "Hard rules" before staging. Short version:
 - `python make_video.py check <name>` must print `0 problem(s)`: it catches people not facing each other (FACE), a named
   object/place/seat that is never framed (NOUN/PICTURE), staring at the lens (STARE), walking away from camera (BACK).
   A waiver (`"not_shown": {"word": "why"}`) is for idioms only and is printed to the user.
 - Camera `az` is relative to the subject's facing unless `world_az: true`; use `world_az` for lens-square shots.
-- Doors/curtains must sit ON a real wall (dining_room back wall: door at x -17.9, curtains at the window x 11, z +1.8).
-  Never leave a door or curtain floating mid-room. +x is screen-LEFT.
+- Doors/curtains must sit ON a real wall. In our own sets the hero door is part of the set (see "Our own look" below); only the old sets
+  (north_pole, maze, ...) need hand-placed doors. Never leave a door or curtain floating mid-room. +x is screen-LEFT.
 - Floating text: beat `"signs"` (`over` an actor follows him; `name` lets a shot frame `prop:<name>`; `sfx: false` = silent).
   Keep panels small (size ~0.7) and put the tag in every shot's framing targets.
 - Speed: `python make_video.py final <name> [--segs 4,5] --music-db 12`: 8 samples, 3 jobs, GPU grade + captions + NVENC in
   one pass, only the listed beats re-render. Never raise `--jobs` above 3 (slower on the 8 GB card).
-- Nothing may clip or overlap: `check` prints `CLIP:` for bodies in props/furniture and props on set decor; use set `dining_room_desk` for a laptop
-  on the table; sitters start on their chair; never stand someone inside a desk/bed. See CLAUDE.md "nothing may clip".
+- Nothing may clip or overlap: `check` prints `CLIP:` for bodies in props/furniture and props on set decor; a laptop goes on `dining_table` in `dining_room_desk` (mapped to own_dining); sitters start on their chair; never stand someone inside a desk/bed. See CLAUDE.md "nothing may clip".
 - ALWAYS look at frames of the changed beats before sending (ffmpeg contact strips); a clean `check` is not enough.
+
+## Our own look (default, 2026-12-12): read `bounce/OWN_LOOK.md` before staging
+
+Everything around the characters is our own low-poly models and sets now (park, street, living room, dining room, bedroom, school
+hall, cafeteria, white room). You keep writing the old names in plan.json (`"set": "park"`, `"on": "bench5"`, item `"pizza_slice"`,
+prop `"door_leaf"`): `bounce/tools/own_look.py` maps them when the beat is built. Rules that come with it:
+- People standing or sitting are perfectly still (never add sway, never turn `anim.STILL` off).
+- Seats are real objects: `bench1-3` (park), `chair1-5` (dining; 1-2 face the lens), `chair1-16` (cafeteria), `sofa_l/m/r`, `chair1`/`bed_edge` (bedroom), `throne`. Exact table: OWN_LOOK.md. Anything else: make it.
+- The hero door of a set has no leaf: every beat shows it closed, and a beat that opens it uses
+  `own_look.leaf("<own set>", "wN")` in `props` plus the reach/push poses (recipe in OWN_LOOK.md). Never put a door in the middle of a room.
+- A prop named with a word of the line (`"door"`, `"bench"`) makes the engine override your shots: pick another name.
+- **A line names something we have no model for** (a bell tower, a bus, a sandwich...)? Do not use a box or the old bloxy prop:
+  make the model (OWN_LOOK.md "Adding a model or a set": a few lines in `assets3d/make_samples.py`, one command, look at the sheet),
+  then use it as `own_<name>`. Tell the user which new model you made. Same for a place with no set.
+- `"side": true` on a shot waives the BACK check: use it only for walking-by / seen-from-behind shots and say so in your report.
+- `check` cannot see a hedge or lamp post in front of the lens: ALWAYS look at the preview contact sheets (one frame per beat).
+- Final renders need the GPU (NVENC), max 3 Blender jobs; a segment can crash the driver: re-run it with `--segs N`.
+- The default score is synthesized locally. Use music you can publish. Keep voice credentials in the local keys.env file.
 
 ## 0. Ready?
 
@@ -59,8 +76,8 @@ Before the first video in a session, read:
 
 Then fill in every beat:
 - `"cast"`: role -> character name (`{"leo": "red", "mia": "mia"}`).
-- Each beat: `"set"` (the place the line names: school_front, school_hall, cafeteria, bedroom, driveway, park,
-  playground, dining_room, doctor_office, north_pole, baseplate, ...), `"place"` (where everyone stands:
+- Each beat: `"set"` (the place the line names: park, playground, school_front, school_hall, cafeteria, bedroom, driveway,
+  dining_room, doctor_office, baseplate (= white room); they render as our own sets, see above; north_pole/maze/bus keep the old look), `"place"` (where everyone stands:
   `[x, y, yaw]`, yaw 0 faces the camera), `"do"` (actions on words: `"at": "w3"` = the 4th word of that beat).
 - **Beat 1 is the hook:** the rule happening with big motion from the first frame (run, fall, crash, crowd...).
 - Every object, place and action a line names must be on screen (props, `hold`, verbs). See STORY_PIPELINE.
@@ -118,9 +135,9 @@ Run it in the background if you can. If the computer struggles, set `"render_job
 
 - Tell them the file: `bounce/clips/<name>/out.mp4` (1080x1920, ready for YouTube Shorts / TikTok). Open the
   folder for them if you can.
-- Say what you checked (the pictures) and what you could not (you can't hear it): ask them to listen to the voice.
-- **Music (optional):** without a music file, a soft background bed is made automatically. For real music: free
-  instrumental tracks from the YouTube Audio Library (studio.youtube.com -> Audio library) or pixabay.com/music.
-  Save it as `bounce/clips/<name>/audio/music.mp3` (no singing!), then run `python make_video.py post <name>` (a
-  few seconds; it only redoes the sound and captions).
-- Want changes? Small sound/caption changes: `post`. Picture changes: edit plan.json, `check`, then `final` again.
+- Check the exported audio as well as the pictures when possible. Say what was verified.
+- To remix or change captions from the final frames, run python make_video.py post <name> --final. For changed pictures run check and render again.
+
+## Town Story Studio v1
+
+Use the town-story-director review before and after the render. Start with examples/miss_me_most/plan.json for a worked 22-beat plan. Choose elm_cypress for the warm kitchen or elm_linden for the bunk room. Use look.weather shower on town_high_street with the cast at y = -18.62 or mist on maze_hall at y = 1. Match the example's look.haze separately. Keep faces clear and put backlight on the far side of the cast. Check the handoff and first 12 frames before delivery. Use two jobs on a shared 8 GB GPU and one if the computer struggles.
