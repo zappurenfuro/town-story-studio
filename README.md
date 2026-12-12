@@ -2,11 +2,32 @@
 
 Make a vertical **“In This Town” animated short** in Blender. Stage a scene, time each action to a spoken word, and see the result before rendering the full reel. The project includes a connected town, smaller sets built for camera work, and skills for Claude Code and Codex.
 
+[Download the current project ZIP](https://github.com/zappurenfuro/town-story-studio/archive/refs/heads/main.zip) · [First render](#get-the-first-shots-on-screen) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md)
+
+## Story commands
+
+Extract the current project and open the folder containing `make_video.py` in Codex or Claude Code. Keep the hidden `.agents` and `.claude` folders together. Both sets of shortcuts are included. The original [v1 download](https://github.com/zappurenfuro/town-story-studio/releases/tag/studio-v1.0.0) predates the romance shortcut.
+
+**Try this in chat** — “Cook another romance reel. Show me the script first.”
+
+You can start writing before installing Blender. Use plain English or type a shortcut in chat followed by your request.
+
+| What you want | Codex | Claude Code | Example request |
+| --- | --- | --- | --- |
+| Set up the project | `$setup` | `/setup` | Check my computer and run the test video. |
+| Pitch ideas | `$town-story-scripts` | `/town-story-scripts` | Give me three mysteries set at school. |
+| Write a rom-com | `$make-town-romance` | `/make-town-romance` | My crush keeps missing the bus on purpose. Script first. |
+| Design an actor | `$new-character` | `/new-character` | Make a new classmate in a green blazer. |
+| Produce a reel | `$make-town-video` | `/make-town-video` | Use my approved script. Show a silent preview before narration. |
+| Review a cut | `$town-story-director` | `/town-story-director` | Check whether the last joke works on mute. |
+
+The [romance shortcut](.claude/skills/make-town-romance/SKILL.md) writes one original script by default. When you like it, say “Make this with the cast I picked.” It uses the same video workflow and includes a Blender thumbnail with the actual cast. You can ask for just the [cast sheet](assets/cast_lineup.jpg) or a rewrite at any point.
+
+Setup prints the command list. To see it again without running setup, use `python setup_check.py --commands` in the project folder.
+
 ![Leo in the kitchen, a rain shower outside the shops, and the pepper handoff in the maze](docs/story.jpg)
 
 In [Miss Me Most](examples/miss_me_most/plan.json), a sneeze sends Leo to whoever misses him most. His sister disappears, and every attempt to reach her puts him back in his mother's kitchen. The editable example covers 22 beats and 934 frames at 24 fps.
-
-[Download v1](https://github.com/zappurenfuro/town-story-studio/releases/latest) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md) · [Shot syntax](bounce/tools/plan_story.py)
 
 ## Lantern character update
 
@@ -16,7 +37,7 @@ In [Miss Me Most](examples/miss_me_most/plan.json), a sneeze sends Leo to whoeve
 
 The first release brought the connected town, household interiors, weather and Miss Me Most into one project. The character update adds generators for the six After School and ten Nocturne characters, then ten more in Lantern. Lantern includes 33 expressions per Blender character and an editable starting rig for your next cast member. The story renderer now picks up each character’s own face textures and keeps the soft outline on props.
 
-The v1 archive remains available for the original project. Use the current main branch for the new scripts.
+The v1 archive remains available for the original project. Use the current main branch for the new scripts and [shot syntax](bounce/tools/plan_story.py).
 
 ## Get the first shots on screen
 
@@ -44,18 +65,6 @@ python make_video.py final miss_me_most --jobs 2 --music-db 17
 ```
 
 Review the sheets after the preview. A new reading changes the timings, so check the landing, the short jump and the pepper handoff. Adjust the beat actions and score if needed. The final MP4 is in `bounce/clips/miss_me_most/out.mp4` at 1080 × 1920. To remix without rendering the scene again, run `python make_video.py post miss_me_most --final --music-db 17`. GPU post uses CUDA and NVENC when available. The CPU path needs extra disk space.
-
-## Direct a new story
-
-Open this folder in Claude Code or copy the three town folders from [.claude/skills](.claude/skills) into your Codex skills directory. Review local scripts before running them. A good first request is
-
-> Use make-town-video. In this town every apology turns into a letter. Make a 30-second mystery in the classroom and the rainy street. Show me the letter changing hands. Start with a silent staging test and wait before using paid speech.
-
-| Skill | Job |
-| --- | --- |
-| [town-story-scripts](.claude/skills/town-story-scripts/SKILL.md) | Write a premise that can be shown with the available cast and props. |
-| [town-story-director](.claude/skills/town-story-director/SKILL.md) | Check story logic, prop continuity, framing and reactions. |
-| [make-town-video](.claude/skills/make-town-video/SKILL.md) | Stage the shots, prepare speech, render, caption and export. |
 
 ## Explore Elm Park
 

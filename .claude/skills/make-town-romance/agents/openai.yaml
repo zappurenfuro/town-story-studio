@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Town Romance"
+  short_description: "Write a playful two-person rom-com, script first"
+  default_prompt: "Use $make-town-romance to pitch one fresh romantic comedy reel and show me the script first."

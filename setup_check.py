@@ -1,6 +1,7 @@
 """Checks that everything this project needs is on your computer, and fixes what it can.
 
-    python setup_check.py           look only, change nothing
+    python setup_check.py --commands  list chat shortcuts without running setup
+    python setup_check.py             check dependencies and create missing personal settings
     python setup_check.py --fix     also install what is missing (Python packages, FFmpeg, Blender)
     python setup_check.py --kokoro  also set up the free offline voice (Kokoro, ~340 MB download)
 
@@ -187,11 +188,31 @@ def make_personal_files():
             print("  made %s (your own settings; safe to edit)" % dst)
 
 
+def show_commands():
+    print("""
+Town Story Studio | Type these in chat, or ask in plain English.
+Codex                   Claude Code             What to ask for
+$setup                  /setup                  Check my setup and run a test
+$town-story-scripts     /town-story-scripts     Pitch three story ideas
+$make-town-romance      /make-town-romance      Write a crush comedy, script first
+$new-character          /new-character          Create a character
+$make-town-video        /make-town-video        Produce my approved script
+$town-story-director    /town-story-director    Review the shots and pacing
+
+Try "Cook another romance reel. Script first."
+Show this list again in a terminal with python setup_check.py --commands
+""")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fix", action="store_true")
     ap.add_argument("--kokoro", action="store_true")
+    ap.add_argument("--commands", action="store_true", help="Show chat shortcuts and exit without setup")
     a = ap.parse_args()
+    if a.commands:
+        show_commands()
+        return
     print("\nChecking your computer for the Town Story Engine...\n")
     make_personal_files()
     check_python()
@@ -201,7 +222,7 @@ def main():
     if not any("package" in p for p in problems):
         check_voice(a.kokoro)
     check_extras()
-    print()
+    show_commands()
     if problems:
         print("NOT READY YET: %d thing(s) to fix (see [MISSING] above)." % len(problems))
         if not a.fix:

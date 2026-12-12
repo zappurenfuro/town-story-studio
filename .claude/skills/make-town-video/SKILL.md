@@ -5,6 +5,8 @@ description: Make a finished vertical "In this town..." Roblox-style story Short
 
 # Make a town story video
 
+For a romance reel or a story like One Favor, Crooked Tie or Retake, use [make-town-romance](../make-town-romance/SKILL.md) for the script and its approval step. Resume production with the agreed script. Skip the generic town-rule opener, pitch count and runtime defaults for that mode.
+
 The user talks; you do the work. Keep them posted in short, friendly lines ("Writing the script...", "Now drawing
 the video, this part takes a while"). Never show them JSON or code unless they ask.
 

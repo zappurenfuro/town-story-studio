@@ -22,11 +22,13 @@ Most people using this folder are beginners: often young, often new to coding an
 | when the user... | use skill |
 |---|---|
 | is new, says "set me up", "get started", "install", "does it work?", or anything fails because something is missing | `setup` |
+| wants a romance reel, a crush comedy or a story like Retake | `make-town-romance` |
+| wants a staging or continuity review | `town-story-director` |
 | wants a video, has an idea or a script, says "make a video" | `make-town-video` |
 | wants ideas, a script, a hook or a title | `town-story-scripts` |
 | wants a new character, different clothes, their own avatar | `new-character` |
 
-If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
+For the shortcut menu, use `python setup_check.py --commands`. Ideas, scripts and the menu work before setup. If `settings.json` is missing, use `setup` before production.
 
 ## The commands (you run these)
 

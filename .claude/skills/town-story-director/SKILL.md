@@ -1,6 +1,6 @@
 ---
 name: town-story-director
-description: Director's checklist for the Roblox "In this town" story engine (TownStoryEngine). Use BEFORE staging a plan.json and AFTER every render, to catch what the per-shot checks cannot: dead air, repeated shots or scenes in a row, people re-sitting at every cut, items that are named but never handled, tiny actors in wide shots, stories that do not make sense.
+description: Review Town Story scripts, staging and renders for pacing, framing, reactions, prop contact and continuity.
 ---
 
 # Town story director

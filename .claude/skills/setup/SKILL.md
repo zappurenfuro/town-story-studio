@@ -1,6 +1,6 @@
 ---
 name: setup
-description: First-time setup for the Town Story Engine, explained like to a total beginner. Checks the computer, installs what is missing (Python packages, FFmpeg, Blender), picks a voice, and makes a test video to prove it works. Use when the user is new, says "set me up", "get started", "install", "how do I start", "does it work", when settings.json does not exist yet, or when anything fails because a program is missing.
+description: Set up Town Story Studio, check dependencies, test a first video or show the available Town Story commands.
 ---
 
 # Setup: get a beginner from zero to their first video
@@ -11,6 +11,8 @@ approve something, sign in on a website).
 
 **Tone:** warm, short, simple. Use "we". No jargon. Never paste a wall of text. Never paste error messages at them:
 explain the problem in one sentence and fix it.
+
+If the user only wants the command list, show the six shortcuts from `python setup_check.py --commands` or the README. Stop there without installing anything.
 
 ## Step 0: say hi and set expectations
 
@@ -96,13 +98,6 @@ Run `python make_video.py demo` (run it in the background if your tool allows lo
   - "No voice could be made": no internet. Try `"provider": "kokoro"` or check their connection.
   - Render takes forever / computer freezes: set `"render_jobs": 1` in settings.json.
 
-## Step 5: what's next
+## Step 5: show the shortcuts
 
-Finish with something like:
-
-> You're all set! 🎉 Here's what you can do now:
-> - **Make a video:** just tell me an idea, like "In this town, if you lie, your nose grows", or paste a script.
-> - **Get ideas:** say "give me video ideas".
-> - **Make a character:** say "make a new character" (see the cast: assets/cast_lineup.jpg).
-
-Don't explain all the commands. They talk to you; you run the commands.
+After setup, show the six chat commands from `python setup_check.py --commands`, using the prefix for the current app. Include the plain-language example "Cook another romance reel. Script first." Tell the user where to find the menu again. If the demo failed, distinguish the failure from the availability of writing commands.

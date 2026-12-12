@@ -5,6 +5,8 @@ description: Write scripts and pitch ideas for vertical "In this town..." / "In 
 
 # Town story scripts
 
+For a romance reel or a story like One Favor, Crooked Tie or Retake, use [make-town-romance](../make-town-romance/SKILL.md) for the script and its approval step. Resume production with the agreed script. Skip the generic town-rule opener, pitch count and runtime defaults for that mode.
+
 You write the script. The `make-town-video` skill turns it into a video. Explain things simply: many users are
 beginners. Show them the script as plain text and ask before building.
 
