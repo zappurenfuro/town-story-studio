@@ -1,4 +1,4 @@
-# Town Story Studio · v1
+# Town Story Studio
 
 Make a vertical **“In This Town” animated short** in Blender. Stage a scene, time each action to a spoken word, and see the result before rendering the full reel. The project includes a connected town, smaller sets built for camera work, and skills for Claude Code and Codex.
 
@@ -7,6 +7,16 @@ Make a vertical **“In This Town” animated short** in Blender. Stage a scene,
 In [Miss Me Most](examples/miss_me_most/plan.json), a sneeze sends Leo to whoever misses him most. His sister disappears, and every attempt to reach her puts him back in his mother's kitchen. The editable example covers 22 beats and 934 frames at 24 fps.
 
 [Download v1](https://github.com/zappurenfuro/town-story-studio/releases/latest) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md) · [Shot syntax](bounce/tools/plan_story.py)
+
+## Lantern character update
+
+[Get the ten-character Blender gallery](https://github.com/zappurenfuro/town-story-studio/releases/tag/lantern-v1.1.0) · [Character names, expressions and rebuild commands](docs/Lantern.md)
+
+![The Lantern cast](docs/lantern.png)
+
+The first release brought the connected town, household interiors, weather and Miss Me Most into one project. The character update adds generators for the six After School and ten Nocturne characters, then ten more in Lantern. Lantern includes 33 expressions per Blender character and an editable starting rig for your next cast member. The story renderer now picks up each character’s own face textures and keeps the soft outline on props.
+
+The v1 archive remains available for the original project. Use the current main branch for the new scripts.
 
 ## Get the first shots on screen
 

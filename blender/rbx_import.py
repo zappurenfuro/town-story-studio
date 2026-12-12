@@ -140,6 +140,22 @@ def import_avatar(avatar_dir, name=None):
             mat = body_mat_for(p["texture"])
         else:
             mat = head_material(name + "_head", os.path.join(avatar_dir, p["texture"]), p["color"])
+            if data.get("fiber_detail"):
+                # Retain small iris reflections in low light. Only the decal's
+                # reflective whites contribute; the bare head stays unlit by it.
+                nt = mat.node_tree
+                bs = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+                tex = next(n for n in nt.nodes if n.type == "TEX_IMAGE")
+                glint = nt.nodes.new("ShaderNodeValToRGB")
+                glint.color_ramp.elements[0].position = .46
+                glint.color_ramp.elements[1].position = .97
+                gate = nt.nodes.new("ShaderNodeMath")
+                gate.operation = "MULTIPLY"
+                nt.links.new(tex.outputs["Color"], glint.inputs[0])
+                nt.links.new(tex.outputs["Alpha"], gate.inputs[0])
+                nt.links.new(glint.outputs[0], gate.inputs[1])
+                nt.links.new(gate.outputs[0], bs.inputs["Emission Color"])
+                bs.inputs["Emission Strength"].default_value = .18
         joint = _empty("%s_%s_joint" % (name, pname), col)
         ob = make_mesh("%s_%s" % (name, pname), p, mat, col)
         if p["parent"] is None:
@@ -156,6 +172,42 @@ def import_avatar(avatar_dir, name=None):
     for a in data["accessories"]:
         tex = os.path.join(avatar_dir, a["texture"]) if a["texture"] else None
         mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"])
+        if data.get("ink_hair") and a["id"] == "fiber":
+            # Preserve the painted strokes under moving lights, with a
+            # modest diffuse component for the light direction.
+            nt = mat.node_tree
+            bs = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+            texnode = next(n for n in nt.nodes if n.type == "TEX_IMAGE")
+            bs.inputs["Roughness"].default_value = .92
+            bs.inputs["Specular IOR Level"].default_value = .048
+            ink = nt.nodes.new("ShaderNodeMixRGB")
+            ink.blend_type = 'MULTIPLY'
+            ink.inputs[0].default_value = 1
+            ink.inputs[2].default_value = (.52,.52,.52,1)
+            nt.links.new(texnode.outputs["Color"], ink.inputs[1])
+            nt.links.new(ink.outputs[0], bs.inputs["Base Color"])
+            nt.links.new(texnode.outputs["Color"], bs.inputs["Emission Color"])
+            bs.inputs["Emission Strength"].default_value = .48
+            if data.get("flat_paint"):
+                ink.inputs[2].default_value = (.084,.084,.084,1)
+                bs.inputs["Specular IOR Level"].default_value = 0.
+                bs.inputs["Emission Strength"].default_value = .916
+        elif data.get("fiber_detail") and a["id"] == "fiber":
+            nt = mat.node_tree
+            bs = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+            texnode = next(n for n in nt.nodes if n.type == "TEX_IMAGE")
+            bs.inputs["Roughness"].default_value = .48
+            if bs.inputs.get("Anisotropic IOR Level") is not None:
+                bs.inputs["Anisotropic IOR Level"].default_value = .36
+                tangent = nt.nodes.new("ShaderNodeTangent")
+                tangent.direction_type = "UV_MAP"
+                tangent.uv_map = "UVMap"
+                nt.links.new(tangent.outputs[0], bs.inputs["Tangent"])
+            bump = nt.nodes.new("ShaderNodeBump")
+            bump.inputs["Strength"].default_value = .22
+            bump.inputs["Distance"].default_value = .007
+            nt.links.new(texnode.outputs["Color"], bump.inputs["Height"])
+            nt.links.new(bump.outputs["Normal"], bs.inputs["Normal"])
         ob = make_mesh("%s_%s" % (name, a["name"]), a, mat, col)
         ob.parent = parts[a["part"]]
 

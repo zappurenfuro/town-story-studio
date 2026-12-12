@@ -398,8 +398,11 @@ def _ground_z(x, y):
 
 # face swaps: one image node per head material, swapped by a frame handler
 face_nodes = {}
+cast_face_dirs = {}
 for name, rig in rigs.items():
     head = rig["parts"]["Head"]
+    if rig["data"].get("expression_folder") == "expressions":
+        cast_face_dirs[name] = os.path.join(ROOT, "assets", "avatars_classic", data["actors"][name], "expressions")
     for slot in head.material_slots:
         for n in slot.material.node_tree.nodes:
             if n.type == "TEX_IMAGE":
@@ -407,11 +410,13 @@ for name, rig in rigs.items():
 face_imgs = {}
 
 
-def face_image(fname):
-    if fname not in face_imgs:
-        p = os.path.join(FACES, fname + ".png")
-        face_imgs[fname] = bpy.data.images.load(p, check_existing=True) if os.path.exists(p) else None
-    return face_imgs[fname]
+def face_image(fname, actor=None):
+    folder = cast_face_dirs.get(actor, FACES)
+    key = (folder, fname)
+    if key not in face_imgs:
+        p = os.path.join(folder, fname + ".png")
+        face_imgs[key] = bpy.data.images.load(p, check_existing=True) if os.path.exists(p) else None
+    return face_imgs[key]
 
 
 # ------------------------------------------------------------------ compositor: bloom + grade
@@ -597,7 +602,7 @@ def _apply_frame(scn, *_):
         fn = st.get("face")
         if name in face_nodes:
             node, orig = face_nodes[name]
-            node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face
+            node.image = (face_image(fn, name) if fn else None) or orig   # None = the avatar's own face
     bsets.update_effects(scn.frame_current, data, fr)
     bsets.update_cutaways(fr["cam"]["pos"], fr["cam"].get("target"))
     bsets.apply_shot_hides(fr.get("cut", 0), (scn.frame_current - 1) / data["fps"])   # per shot, never mid-shot
@@ -614,7 +619,6 @@ for _fi, _fr in enumerate(frames):
 bpy.app.handlers.frame_change_pre.append(_apply_frame)
 import polish  # noqa: E402  (opt-in look upgrade: --polish soft|soft_outline|toon, default off)
 polish.apply(opt("--polish", os.environ.get("POLISH", "none")), SET_NAME, rigs, frames, LOOK["name"])
-
 # linear interpolation between the per-frame keys (motion blur samples between frames)
 for ob in list(bpy.data.objects) + [cam.data]:
     ad = getattr(ob, "animation_data", None)

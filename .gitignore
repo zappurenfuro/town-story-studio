@@ -20,3 +20,86 @@ FILMING_NOTES.md
 .env.*
 assets/music/*
 finals/
+
+# Agensi customer files and installed private skill copies
+[Aa]gensi*/
+[Pp]remium/
+**/in-this-town-roblox-shorts-director/
+**/episode-room.md
+**/cut_sheet.py
+**/roll_call.py
+**/roll_call/
+**/skill/
+**/In-This-Town*.zip
+**/Town-Story-Studio*.zip
+*.zip
+# Production-only studies, Studio exports, and local settings
+**/Studio references/
+**/Reference Study/
+**/Character Library/
+**/RobloxReference/
+**/Lark Study/
+**/studio_hair.py
+*.rbxm
+*.rbxmx
+*.blend[0-9]*
+*.env
+!keys.example.env
+.env
+.env.*
+/assets/music/
+/finals/
+**/cut_sheet.*.txt
+# Locally built character data. Regenerate with the published scripts.
+/assets/avatars_classic/hana/
+/avatars_classic/hana.json
+/assets/avatars_classic/rin/
+/avatars_classic/rin.json
+/assets/avatars_classic/nia/
+/avatars_classic/nia.json
+/assets/avatars_classic/faye/
+/avatars_classic/faye.json
+/assets/avatars_classic/yuki/
+/avatars_classic/yuki.json
+/assets/avatars_classic/sora/
+/avatars_classic/sora.json
+/assets/avatars_classic/vega/
+/avatars_classic/vega.json
+/assets/avatars_classic/roux/
+/avatars_classic/roux.json
+/assets/avatars_classic/eira/
+/avatars_classic/eira.json
+/assets/avatars_classic/kaia/
+/avatars_classic/kaia.json
+/assets/avatars_classic/maeve/
+/avatars_classic/maeve.json
+/assets/avatars_classic/solene/
+/avatars_classic/solene.json
+/assets/avatars_classic/inez/
+/avatars_classic/inez.json
+/assets/avatars_classic/sable/
+/avatars_classic/sable.json
+/assets/avatars_classic/lark/
+/avatars_classic/lark.json
+/assets/avatars_classic/lilac/
+/avatars_classic/lilac.json
+/assets/avatars_classic/ayla/
+/avatars_classic/ayla.json
+/assets/avatars_classic/briar/
+/avatars_classic/briar.json
+/assets/avatars_classic/cleo/
+/avatars_classic/cleo.json
+/assets/avatars_classic/dahlia/
+/avatars_classic/dahlia.json
+/assets/avatars_classic/emi/
+/avatars_classic/emi.json
+/assets/avatars_classic/freya/
+/avatars_classic/freya.json
+/assets/avatars_classic/gia/
+/avatars_classic/gia.json
+/assets/avatars_classic/haru/
+/avatars_classic/haru.json
+/assets/avatars_classic/isla/
+/avatars_classic/isla.json
+/assets/avatars_classic/june/
+/avatars_classic/june.json

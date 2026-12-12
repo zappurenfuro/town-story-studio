@@ -33,7 +33,7 @@ def _layer(size, live, t, fps):
     return np.array(img.crop(box), copy=True), box[0], box[1]
 
 
-def run(pairs, caps, fps, preset, silent, sheet_dir, sheet_cols=8, sheet_w=120):
+def run(pairs, caps, fps, preset, silent, sheet_dir, sheet_cols=8, sheet_w=120, finish=None):
     dev = torch.device("cuda")
     p = grade.PRESETS[preset]
     cache, lock = {}, threading.Lock()
@@ -41,6 +41,8 @@ def run(pairs, caps, fps, preset, silent, sheet_dir, sheet_cols=8, sheet_w=120):
     def prep(item):
         src, n = item
         im = cv2.imread(src() if callable(src) else src, cv2.IMREAD_COLOR)                          # BGR uint8, GIL released while decoding
+        if finish is not None:
+            im = finish(im, n)
         t = (n - 1) / fps
         live = [c for c in caps if c[0] <= t + 1e-6 < c[1]]
         lay = None

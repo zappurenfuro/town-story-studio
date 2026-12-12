@@ -5,9 +5,9 @@
 
 Presets: none | soft | soft_outline | toon
     soft          surface variation on set materials, calmer ceiling lamps, key/fill/rim lights, trim + table skirt
-    soft_outline  soft + a thin dark inverted-hull outline on characters and props
+    soft_outline  soft + a thin dark inverted-hull outline on props
     toon          soft_outline + 3-band cel shading on characters and props (Shader to RGB, EEVEE only)
-Called once, after the actors and held items exist, so outlines reach them too.
+Actors use their material shading without inverted hulls, including on legacy story plans.
 """
 import math
 
@@ -172,7 +172,7 @@ def outlines(width, skip_names, only_prefixes):
                _principled(s.material).inputs["Emission Strength"].default_value > 0.5 for s in ob.material_slots):
             continue                                                                # flames / screens: no outline
         cp = ob.copy()
-        cp.data = _shell_mesh(ob, width)                                            # rigid parts: no armature, the copy follows the same parent
+        cp.data = _shell_mesh(ob, width * ob.get("line_weight", 1.0))                                            # rigid parts: no armature, the copy follows the same parent
         cp.modifiers.clear()
         cp.data.materials.clear()
         cp.data.materials.append(om)
@@ -255,7 +255,7 @@ def apply(preset, set_name, rigs, frames, look=""):
     if cfg.get("lights") and not look.startswith("trion"):      # the green hour carries its own ambient: warm lights tint it
         lights(rigs, frames, set_name)
     if cfg.get("outline"):
-        outlines(cfg["outline"], ("belly", "hole", "shell", "chandelier", "ceiling", "lamp"), tuple(n + "_" for n in rigs) + ("prop_",))
+        outlines(cfg["outline"], ("belly", "hole", "shell", "chandelier", "ceiling", "lamp"), ("prop_",))
         bpy.app.handlers.frame_change_pre.append(_follow)
     if cfg.get("toon"):
         toon(char_mats | {s.material.name for o, _ in _PAIRS for s in o.material_slots if s.material})
