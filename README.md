@@ -6,7 +6,7 @@ Make a vertical **“In This Town” animated short** in Blender. Stage a scene,
 
 In [Miss Me Most](examples/miss_me_most/plan.json), a sneeze sends Leo to whoever misses him most. His sister disappears, and every attempt to reach her puts him back in his mother's kitchen. The editable example covers 22 beats and 934 frames at 24 fps.
 
-[Download v1](https://github.com/zappurenfuro/town-story-studio/releases/tag/v1.0.0) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md) · [Shot syntax](bounce/tools/plan_story.py)
+[Download v1](https://github.com/zappurenfuro/town-story-studio/releases/latest) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md) · [Shot syntax](bounce/tools/plan_story.py)
 
 ## Get the first shots on screen
 
@@ -60,4 +60,5 @@ The Blender world includes eight furnished households, the school, hospital, par
 Based on [zappurenfuro/town-story-engine](https://github.com/zappurenfuro/town-story-engine), combining its main and fixes branches. Its earlier history comes from [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine). This is an independent creator project and has no affiliation with Roblox.
 
 The code and documentation retain the [MIT license](LICENSE). Use the original town assets in your own renders. Third-party items keep their own terms. See the [engine credits](ENGINE.md#license), [sound sources](assets/sfx/LICENSES.md) and [texture credits](assets/textures/LICENSES.md). The reference meshes include CC0 work by Kenney and Kay Lousberg, with notices in assets3d. Do not resell the raw sound library or assume that third-party character items, voices or music are cleared for every project. Keep settings.json, keys.env and production recordings local.
+
 
