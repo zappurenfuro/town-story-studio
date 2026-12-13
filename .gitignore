@@ -103,3 +103,22 @@ finals/
 /avatars_classic/isla.json
 /assets/avatars_classic/june/
 /avatars_classic/june.json
+
+# Keep private Director installs and Roblox Studio filming assets out of public commits.
+.town-engine
+**/Director/
+**/make-town-romance/assets/iris/
+**/make-town-romance/references/iris.md
+**/make-town-romance/references/roblox-studio.md
+**/make-town-romance/scripts/build_cast.luau
+**/Studio Cast/
+**/Iris Kit/
+*.rbxl
+*.rbxlx
+**/Expression59.luau
+**/EyeColors.luau
+**/Ink.luau
+**/retake_cover.py
+**/tie_cover.py
+**/crooked_tie.py
+**/town_blue_face.py

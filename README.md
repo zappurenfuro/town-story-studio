@@ -4,6 +4,14 @@ Make a vertical **“In This Town” animated short** in Blender. Stage a scene,
 
 [Download the current project ZIP](https://github.com/zappurenfuro/town-story-studio/archive/refs/heads/main.zip) · [First render](#get-the-first-shots-on-screen) · [Engine manual](ENGINE.md) · [Town guide](town/Town%20Library/Elm%20Park%20Households/Guide.md)
 
+## Which version do I need?
+
+**To write a romance or make a Blender reel**, start with this free project. It includes the romance shortcut, the furnished town and the Blender production workflow. You can also download the [Lantern cast](https://github.com/zappurenfuro/town-story-studio/releases/tag/lantern-v1.1.0) and [preview its expressions](https://github.com/zappurenfuro/town-story-studio/releases/download/lantern-v1.1.0/lantern-expressions.png).
+
+**To film with the Roblox Studio cast**, [In This Town — Roblox Shorts Director on Agensi](https://www.agensi.io/skills/in-this-town-roblox-shorts-director) is the optional paid add-on. Version 1.3.1 includes 11 Studio looks, 24 expressions, 20 eye colors and a gallery for trying them on. Director also includes the Roll Call generator, action timing reports and editable Blender studies for Retake and Crooked Tie.
+
+If you bought Director, follow the project link in its setup guide for the compatible Blender version. Install it in a separate private folder. Roblox Studio loads catalog items subject to availability and permissions.
+
 ## Story commands
 
 Extract the current project and open the folder containing `make_video.py` in Codex or Claude Code. Keep the hidden `.agents` and `.claude` folders together. Both sets of shortcuts are included. The original [v1 download](https://github.com/zappurenfuro/town-story-studio/releases/tag/studio-v1.0.0) predates the romance shortcut.
