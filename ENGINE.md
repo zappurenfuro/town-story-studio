@@ -98,7 +98,7 @@ Tell Claude what happened (*"it says Blender was not found"*). The `setup` skill
 
 ## License
 
-The code and docs are MIT licensed (see [LICENSE](LICENSE)): use them, change them, make money with your videos.
+Original code and documentation by zappurenfuro are licensed under [MITNC-1.0](LICENSE). Contributions by other Town Story Engine authors remain under the [MIT License](LICENSE-MIT).
 Included third-party assets keep their own terms: Roblox avatar items and models belong to Roblox and their
 creators (bundled so the tool works out of the box; use them under Roblox's terms); sound effects are from Kenney
 (CC0) and BigSoundBank (free, don't resell the raw sounds), see `assets/sfx/LICENSES.md`; ground textures are
